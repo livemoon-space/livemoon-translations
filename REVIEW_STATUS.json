@@ -1,0 +1,48 @@
+{
+  "catalogue_date": "2026-11-30",
+  "source_sha256": "dd9fc27dc9d6b6fb08da6eb7f9cffb1fcd09eb4e5e6bff04eecbb8626bacc958",
+  "entries_per_language": 4760,
+  "tables": {
+    "Localizable": 4749,
+    "Viewport": 7,
+    "InfoPlist": 4
+  },
+  "languages": {
+    "zh-Hans": {
+      "structural_coverage": "complete",
+      "native_speaker_review": "pending"
+    },
+    "fr": {
+      "structural_coverage": "complete",
+      "native_speaker_review": "pending"
+    },
+    "es": {
+      "structural_coverage": "complete",
+      "native_speaker_review": "pending"
+    },
+    "ja": {
+      "structural_coverage": "complete",
+      "native_speaker_review": "pending"
+    },
+    "de": {
+      "structural_coverage": "complete",
+      "native_speaker_review": "pending"
+    }
+  },
+  "initial_translation": "Apple on-device Translation; source text processed locally.",
+  "editorial_corrections": "Core controls, lunar phases, compass and coordinate abbreviations, astronomy terminology, permission prompts, plurals, format placeholders, scientific notation and identified numerical captions.",
+  "release_policy": "Reviewed pinned imports are compiled into native app releases. Community changes are not downloaded by the running app.",
+  "checks": {
+    "data_validation": "passed",
+    "validator_regression_cases": 8,
+    "actual_compiled_catalogue_languages": [
+      "en",
+      "zh-Hans",
+      "fr",
+      "es",
+      "ja",
+      "de"
+    ],
+    "english_fallback": "passed"
+  }
+}
