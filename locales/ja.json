@@ -1,6 +1,6 @@
 {
   "locale": "ja",
-  "source_sha256": "dd9fc27dc9d6b6fb08da6eb7f9cffb1fcd09eb4e5e6bff04eecbb8626bacc958",
+  "source_sha256": "25ad8c34735527e54daee7b5deafce51ac9b84bc59f92c8685c85e21724b487b",
   "tables": {
     "Localizable": {
       "": {
@@ -149,6 +149,18 @@
       },
       "%@ UTC": {
         "value": "%@ UTC"
+      },
+      "%@ after sunrise": {
+        "value": "日の出の%@後"
+      },
+      "%@ after sunset": {
+        "value": "日の入りの%@後"
+      },
+      "%@ before sunrise": {
+        "value": "日の出の%@前"
+      },
+      "%@ before sunset": {
+        "value": "日の入りの%@前"
       },
       "%@ below": {
         "value": "%@ 以下"
@@ -6957,6 +6969,9 @@
       "Topographic limb mode requires installed fine terrain data.": {
         "value": "地形リムモードには、インストールされた細かい地形データが必要です。"
       },
+      "Toronto (example)": {
+        "value": "トロント（例）"
+      },
       "Toronto, ON": {
         "value": "オンタリオ州トロント"
       },
@@ -7010,6 +7025,9 @@
       },
       "Triton": {
         "value": "トリトン"
+      },
+      "True bearing %@ degrees, %@": {
+        "value": "真方位角%1$@度、%2$@"
       },
       "True bearing %lld degrees, %@": {
         "value": "真のベアリング %1$lld 度、%2$@"
@@ -7884,6 +7902,681 @@
       "location.status.unknown": {
         "value": "場所の権限ステータスが利用できません。"
       },
+      "logbook.action.new": {
+        "value": "新規"
+      },
+      "logbook.action.select": {
+        "value": "選択"
+      },
+      "logbook.add_target": {
+        "value": "このセッションにターゲットを追加"
+      },
+      "logbook.add_target_heading": {
+        "value": "ターゲットを追加"
+      },
+      "logbook.add_view": {
+        "value": "このビューを追加"
+      },
+      "logbook.added_to_page": {
+        "value": "ページに追加しました"
+      },
+      "logbook.autosave.help": {
+        "value": "変更は自動的に保存されます。"
+      },
+      "logbook.camera.access_message": {
+        "value": "「設定」でLiveMoonのカメラへのアクセスを許可すると、撮影した写真を観測記録に直接保存できます。"
+      },
+      "logbook.camera.access_title": {
+        "value": "カメラへのアクセスを許可"
+      },
+      "logbook.camera.take_photo": {
+        "value": "写真を撮る"
+      },
+      "logbook.camera.unavailable": {
+        "value": "このデバイスではカメラを利用できません。写真ライブラリから写真を追加できます。"
+      },
+      "logbook.camera_photo": {
+        "value": "カメラ写真"
+      },
+      "logbook.capture.area": {
+        "value": "キャプチャ領域"
+      },
+      "logbook.capture.back": {
+        "value": "観測記録に戻る"
+      },
+      "logbook.capture.disc": {
+        "value": "月の円盤のみ"
+      },
+      "logbook.capture.disc_help": {
+        "value": "「月の円盤」は月だけをキャプチャします。視野（FOV）、ラベル、空のオーバーレイは含まれません。"
+      },
+      "logbook.capture.frame_action": {
+        "value": "構図を調整してキャプチャ"
+      },
+      "logbook.capture.frame_help": {
+        "value": "ライブビューポートと時計を調整してから、選択したビューを追加します。"
+      },
+      "logbook.capture.frame_title": {
+        "value": "ビューの構図を調整"
+      },
+      "logbook.capture.open_stage": {
+        "value": "プレビュー & キャプチャ"
+      },
+      "logbook.capture.preview": {
+        "value": "キャプチャの準備ができたビュー"
+      },
+      "logbook.capture.return": {
+        "value": "書く・描く"
+      },
+      "logbook.capture.stage": {
+        "value": "キャプチャを準備"
+      },
+      "logbook.capture.stage_help": {
+        "value": "このフレームでは月全体が中央に配置されています。有効なラベルとビューポートのオーバーレイも含まれます。上の時計を調整してから、このビューを選択した図版に追加します。"
+      },
+      "logbook.capture.timestamp": {
+        "value": "キャプチャ時刻: %@"
+      },
+      "logbook.capture.viewport": {
+        "value": "ビューポート"
+      },
+      "logbook.capture_into": {
+        "value": "観測記録にキャプチャ"
+      },
+      "logbook.catalogue": {
+        "value": "ターゲットカタログ"
+      },
+      "logbook.catalogue_id": {
+        "value": "カタログ識別子"
+      },
+      "logbook.choose_session": {
+        "value": "セッションを選択"
+      },
+      "logbook.cloud_percent": {
+        "value": "雲量"
+      },
+      "logbook.coordinates": {
+        "value": "%@°%@, %@°%@"
+      },
+      "logbook.corrected_sky_quality": {
+        "value": "観測者が補正した空の状態"
+      },
+      "logbook.corrected_values": {
+        "value": "観測者による編集内容はこの記録に保存されます。元の自動入力値は編集可能なアーカイブに保持されます。"
+      },
+      "logbook.dark_mode": {
+        "value": "観測記録のダーク表示"
+      },
+      "logbook.delete.action": {
+        "value": "削除"
+      },
+      "logbook.delete.confirm": {
+        "value": "観測を削除しますか？"
+      },
+      "logbook.delete.many_message": {
+        "value": "このウィンドウ内のキャプチャ、描画、下書きを含めて、%ld 件の観測記録を削除しますか？この操作は取り消せません。"
+      },
+      "logbook.delete.one_message": {
+        "value": "このウィンドウ内のキャプチャ、描画、下書きを含めて「%@」を削除しますか？この操作は取り消せません。"
+      },
+      "logbook.delete.selected": {
+        "value": "選択した観測を削除"
+      },
+      "logbook.delete_observation": {
+        "value": "観測記録を削除"
+      },
+      "logbook.deselect_all": {
+        "value": "すべて選択解除"
+      },
+      "logbook.details": {
+        "value": "記録の詳細"
+      },
+      "logbook.dew_point": {
+        "value": "露点"
+      },
+      "logbook.direction.east": {
+        "value": "東"
+      },
+      "logbook.direction.north": {
+        "value": "北"
+      },
+      "logbook.direction.south": {
+        "value": "南"
+      },
+      "logbook.direction.west": {
+        "value": "西"
+      },
+      "logbook.done_editing": {
+        "value": "編集を完了"
+      },
+      "logbook.done_selecting": {
+        "value": "完了"
+      },
+      "logbook.done_writing": {
+        "value": "記入を完了"
+      },
+      "logbook.edit_conditions": {
+        "value": "観測条件を編集"
+      },
+      "logbook.edit_details": {
+        "value": "詳細を編集"
+      },
+      "logbook.edit_equipment": {
+        "value": "機材と光学系を編集"
+      },
+      "logbook.edit_equipment_help": {
+        "value": "この記録の値を編集します。機材ライブラリは変更されません。"
+      },
+      "logbook.editing_details": {
+        "value": "観測詳細の編集"
+      },
+      "logbook.end": {
+        "value": "終了時刻"
+      },
+      "logbook.entries": {
+        "value": "観測記録"
+      },
+      "logbook.entry_details": {
+        "value": "記録の詳細を編集"
+      },
+      "logbook.entry_position": {
+        "value": "%2$ld 件中 %1$ld 件目"
+      },
+      "logbook.entry_title": {
+        "value": "記録タイトル"
+      },
+      "logbook.export.notes": {
+        "value": "観測メモと詳細"
+      },
+      "logbook.export.recorded_epoch": {
+        "value": "記録された時刻 (UTC)"
+      },
+      "logbook.export_archive": {
+        "value": "編集可能なアーカイブをエクスポート"
+      },
+      "logbook.export_pdf": {
+        "value": "PDFをエクスポート"
+      },
+      "logbook.export_session": {
+        "value": "このセッションをエクスポート"
+      },
+      "logbook.export_share": {
+        "value": "エクスポート、印刷、または共有"
+      },
+      "logbook.field_appearance": {
+        "value": "野外観測用の暗い用紙"
+      },
+      "logbook.fov_height": {
+        "value": "垂直視野 (°)"
+      },
+      "logbook.fov_width": {
+        "value": "水平視野 (°)"
+      },
+      "logbook.generated.add": {
+        "value": "自動ビューを追加"
+      },
+      "logbook.generated.below_horizon": {
+        "value": "地平線より下 · 拡大図"
+      },
+      "logbook.generated.choose_site": {
+        "value": "「詳細を編集」で観測地を選択すると、空のビューを生成できます。"
+      },
+      "logbook.generated.constellations": {
+        "value": "星座の線"
+      },
+      "logbook.generated.custom_view": {
+        "value": "カスタムビューを追加"
+      },
+      "logbook.generated.disc_fov_help": {
+        "value": "この円盤には記録された視野（FOV）の輪郭が表示されます。「構図を調整してキャプチャ」で、オーバーレイのない月の円盤画像を追加できます。"
+      },
+      "logbook.generated.error": {
+        "value": "空のビューを生成できませんでした。もう一度お試しください。"
+      },
+      "logbook.generated.field_caption": {
+        "value": "100° × 73.4° · 模式的な地平線"
+      },
+      "logbook.generated.fov_original_help": {
+        "value": "この輪郭は元のキャプチャ画像に含まれています。新しい視野（FOV）のキャプチャでは、輪郭の表示と非表示を切り替えられます。"
+      },
+      "logbook.generated.fov_outline": {
+        "value": "視野（FOV）の輪郭"
+      },
+      "logbook.generated.illumination": {
+        "value": "照らされた割合 %.1f%% · 拡大図"
+      },
+      "logbook.generated.labels": {
+        "value": "ラベル"
+      },
+      "logbook.generated.lines_short": {
+        "value": "ライン"
+      },
+      "logbook.generated.loading": {
+        "value": "空のビューを生成中…"
+      },
+      "logbook.generated.moon_inset": {
+        "value": "拡大された月"
+      },
+      "logbook.generated.refresh": {
+        "value": "自動ビューを更新"
+      },
+      "logbook.generated.stale": {
+        "value": "記録の時間または場所が変更されました。準備ができたら自動ビューを更新してください。"
+      },
+      "logbook.header.automatic": {
+        "value": "自動入力"
+      },
+      "logbook.header.edited": {
+        "value": "編集済み"
+      },
+      "logbook.header.optical_train": {
+        "value": "光学系の構成"
+      },
+      "logbook.header.position_air": {
+        "value": "位置と大気"
+      },
+      "logbook.header.reference": {
+        "value": "記録 %@"
+      },
+      "logbook.header.sky_conditions": {
+        "value": "空の状況"
+      },
+      "logbook.header.title": {
+        "value": "月面観測記録"
+      },
+      "logbook.humidity": {
+        "value": "湿度"
+      },
+      "logbook.index": {
+        "value": "観測記録の索引"
+      },
+      "logbook.invalid_end": {
+        "value": "終了時刻は観測開始後でなければなりません。"
+      },
+      "logbook.invalid_record": {
+        "value": "保存する前に、記録の時刻、天候、機材、月の値を確認してください。"
+      },
+      "logbook.invalid_weather": {
+        "value": "気象測定値を確認してください。パーセントは0〜100、風速は0以上である必要があります。"
+      },
+      "logbook.libration_latitude": {
+        "value": "緯度秤動 (°)"
+      },
+      "logbook.libration_longitude": {
+        "value": "経度秤動 (°)"
+      },
+      "logbook.mark_image": {
+        "value": "画像をマークアップ"
+      },
+      "logbook.mark_image_help": {
+        "value": "画像に描き込みます。ページ上で画像を移動したりサイズを変更したりしても、描き込みは画像に追従します。"
+      },
+      "logbook.measured_weather": {
+        "value": "観測者の測定と補正"
+      },
+      "logbook.method": {
+        "value": "観測方法"
+      },
+      "logbook.method.binoculars": {
+        "value": "双眼鏡"
+      },
+      "logbook.method.imaging": {
+        "value": "天体撮影"
+      },
+      "logbook.method.telescope": {
+        "value": "望遠鏡"
+      },
+      "logbook.method.unaidedEye": {
+        "value": "肉眼"
+      },
+      "logbook.model_run": {
+        "value": "空の状態モデルの実行時刻"
+      },
+      "logbook.moon_options": {
+        "value": "月のキャプチャ"
+      },
+      "logbook.mounted.freehand": {
+        "value": "フリーハンド描画"
+      },
+      "logbook.mounted.help": {
+        "value": "注釈するビューを選択するか、空白のスケッチを開いてフリーハンド描画してください。"
+      },
+      "logbook.mounted_views": {
+        "value": "配置したビューと写真"
+      },
+      "logbook.new_session": {
+        "value": "新しいセッションを開始する"
+      },
+      "logbook.next_entry": {
+        "value": "次の記録"
+      },
+      "logbook.next_target": {
+        "value": "このセッションの次の目標"
+      },
+      "logbook.none": {
+        "value": "なし"
+      },
+      "logbook.object.down": {
+        "value": "下に移動"
+      },
+      "logbook.object.larger": {
+        "value": "拡大"
+      },
+      "logbook.object.left": {
+        "value": "左に移動"
+      },
+      "logbook.object.right": {
+        "value": "右に移動"
+      },
+      "logbook.object.smaller": {
+        "value": "縮小"
+      },
+      "logbook.object.up": {
+        "value": "上に移動"
+      },
+      "logbook.objective": {
+        "value": "観測目標（任意）"
+      },
+      "logbook.observation_details": {
+        "value": "対象・日付・観測地"
+      },
+      "logbook.observer": {
+        "value": "観測者"
+      },
+      "logbook.observer_estimate": {
+        "value": "観測者の推定値"
+      },
+      "logbook.open": {
+        "value": "観測記録を開く"
+      },
+      "logbook.overview.age": {
+        "value": "月齢 %@ 日"
+      },
+      "logbook.overview.age_label": {
+        "value": "月齢（日）"
+      },
+      "logbook.overview.age_short": {
+        "value": "月齢 %@ 日"
+      },
+      "logbook.overview.colongitude": {
+        "value": "余経度 %@°"
+      },
+      "logbook.overview.colongitude_short": {
+        "value": "余経度 %@°"
+      },
+      "logbook.overview.libration": {
+        "value": "%@°%@"
+      },
+      "logbook.page.free_text": {
+        "value": "ページ上のテキスト"
+      },
+      "logbook.page.images": {
+        "value": "画像とスケッチ"
+      },
+      "logbook.page.notes": {
+        "value": "観測メモと詳細"
+      },
+      "logbook.page.observation": {
+        "value": "観測記録"
+      },
+      "logbook.page.sketch": {
+        "value": "スケッチページ"
+      },
+      "logbook.page.sketch_hint": {
+        "value": "ここに描くか、画像に印を付けてください"
+      },
+      "logbook.page_tools": {
+        "value": "ページツール"
+      },
+      "logbook.paper.a4": {
+        "value": "A4"
+      },
+      "logbook.paper.letter": {
+        "value": "USレター"
+      },
+      "logbook.paper_size": {
+        "value": "用紙サイズ"
+      },
+      "logbook.plate.blank": {
+        "value": "空白のスケッチ"
+      },
+      "logbook.plate.custom": {
+        "value": "カスタムビュー"
+      },
+      "logbook.plate.disc": {
+        "value": "月の円盤"
+      },
+      "logbook.plate.empty": {
+        "value": "空"
+      },
+      "logbook.plate.fov": {
+        "value": "FOV"
+      },
+      "logbook.plate.hint": {
+        "value": "キャプチャや写真を追加するか、円の中に描いてください。"
+      },
+      "logbook.plate.open_sketch": {
+        "value": "スケッチを開く"
+      },
+      "logbook.plate.populated": {
+        "value": "入力済み"
+      },
+      "logbook.plate.sketch": {
+        "value": "スケッチ"
+      },
+      "logbook.plate.styles": {
+        "value": "表示スタイル"
+      },
+      "logbook.plate.wide": {
+        "value": "広視野"
+      },
+      "logbook.plates": {
+        "value": "図版"
+      },
+      "logbook.position_summary": {
+        "value": "高度 %@° · 方位 %@°"
+      },
+      "logbook.predicted": {
+        "value": "予測"
+      },
+      "logbook.predicted_seeing": {
+        "value": "予測シーイング"
+      },
+      "logbook.predicted_transparency": {
+        "value": "予測透明度"
+      },
+      "logbook.previous_conditions": {
+        "value": "前回の観測から"
+      },
+      "logbook.previous_entry": {
+        "value": "前の記録"
+      },
+      "logbook.print": {
+        "value": "印刷"
+      },
+      "logbook.print.auto_short": {
+        "value": "自動"
+      },
+      "logbook.print.date": {
+        "value": "%1$@ · %2$@ UTC (%3$@ %4$@)"
+      },
+      "logbook.print.field_filter": {
+        "value": "視野 / フィルター"
+      },
+      "logbook.print.field_sketch": {
+        "value": "観測スケッチ"
+      },
+      "logbook.print.masthead": {
+        "value": "月面観測記録"
+      },
+      "logbook.print.notes_continue": {
+        "value": "次のページへ続く"
+      },
+      "logbook.print.notes_continued": {
+        "value": "観測メモ（続き）"
+      },
+      "logbook.print.photo": {
+        "value": "写真"
+      },
+      "logbook.print.plate_key": {
+        "value": "図版の凡例"
+      },
+      "logbook.print.plate_title": {
+        "value": "図版 %1$@ - %2$@"
+      },
+      "logbook.print.transparency": {
+        "value": "透明度 %@"
+      },
+      "logbook.programme": {
+        "value": "観測プログラム"
+      },
+      "logbook.programme.al_lunar": {
+        "value": "Astronomical League · Lunar"
+      },
+      "logbook.programme.al_lunar_ii": {
+        "value": "Astronomical League · Lunar II"
+      },
+      "logbook.programme.lunar_100": {
+        "value": "Charles Wood · Lunar 100"
+      },
+      "logbook.programme.rasc_explore": {
+        "value": "RASC · Explore the Moon"
+      },
+      "logbook.programme.rasc_williamson": {
+        "value": "RASC · Isabel Williamson Lunar"
+      },
+      "logbook.programme_help": {
+        "value": "プログラムと課題の参照情報を記録します。認定はプログラムの主催者が審査します。"
+      },
+      "logbook.programme_rules": {
+        "value": "プログラム要件"
+      },
+      "logbook.quick.expand": {
+        "value": "観測記録の全体を開く"
+      },
+      "logbook.quick.saved": {
+        "value": "観測が保存されました"
+      },
+      "logbook.quick.title": {
+        "value": "クイック記録"
+      },
+      "logbook.record_details": {
+        "value": "観測の詳細"
+      },
+      "logbook.record_end": {
+        "value": "終了時刻を記録"
+      },
+      "logbook.refresh_weather": {
+        "value": "この記録の気象情報を更新"
+      },
+      "logbook.rendering_time": {
+        "value": "レンダリングされたビュー · %@ UTC"
+      },
+      "logbook.retrieved": {
+        "value": "取得時刻"
+      },
+      "logbook.seeing_corrected": {
+        "value": "シーイング %d/5 · 調整済み"
+      },
+      "logbook.seeing_predicted": {
+        "value": "シーイング %d/5 · 予測"
+      },
+      "logbook.select": {
+        "value": "記録を選択"
+      },
+      "logbook.select_all": {
+        "value": "すべて選択"
+      },
+      "logbook.selected_count": {
+        "value": "%ld 件選択済み"
+      },
+      "logbook.sensor_height": {
+        "value": "センサーの高さ（ピクセル）"
+      },
+      "logbook.sensor_width": {
+        "value": "センサー幅（ピクセル）"
+      },
+      "logbook.session": {
+        "value": "観測セッション"
+      },
+      "logbook.session_name": {
+        "value": "セッション名（任意）"
+      },
+      "logbook.show_on_page": {
+        "value": "ページに表示"
+      },
+      "logbook.sky_summary": {
+        "value": "シーイング %d/5 · 透明度 %d/5"
+      },
+      "logbook.source_information": {
+        "value": "自動入力データの出典情報"
+      },
+      "logbook.swipe_to_delete.help": {
+        "value": "記録を左にスワイプして削除してください。"
+      },
+      "logbook.tap_edit": {
+        "value": "タップして編集"
+      },
+      "logbook.task_id": {
+        "value": "ターゲットまたはタスク番号"
+      },
+      "logbook.temperature": {
+        "value": "温度"
+      },
+      "logbook.title": {
+        "value": "観測記録"
+      },
+      "logbook.transparency_corrected": {
+        "value": "透明度 %d/5 · 調整済み"
+      },
+      "logbook.transparency_predicted": {
+        "value": "透明度 %d/5 · 予測"
+      },
+      "logbook.viewport_added": {
+        "value": "この記録にキャプチャ済み"
+      },
+      "logbook.viewport_not_added": {
+        "value": "プレビュー · この記録には追加されていません"
+      },
+      "logbook.viewport_preview": {
+        "value": "ビューポートプレビュー"
+      },
+      "logbook.viewport_refresh": {
+        "value": "ビューポートプレビューを更新"
+      },
+      "logbook.weather": {
+        "value": "天候条件"
+      },
+      "logbook.weather.current": {
+        "value": "報告された気象情報"
+      },
+      "logbook.weather.forecast": {
+        "value": "天気予報"
+      },
+      "logbook.weather.sample": {
+        "value": "サンプル気象情報"
+      },
+      "logbook.weather_attribution": {
+        "value": "気象データの出典表記"
+      },
+      "logbook.weather_kind": {
+        "value": "気象データの種類"
+      },
+      "logbook.weather_source": {
+        "value": "気象情報源"
+      },
+      "logbook.weather_time": {
+        "value": "気象情報の対象時刻"
+      },
+      "logbook.wind_direction": {
+        "value": "風向き"
+      },
+      "logbook.wind_speed": {
+        "value": "風速"
+      },
+      "logbook.write_note": {
+        "value": "メモを書く"
+      },
       "lon=%.4f lat=%.4f zoom=%.3f": {
         "value": "Lon=%.4f lat=%.4f zoom=%.3f"
       },
@@ -7916,6 +8609,12 @@
       },
       "n=%lld": {
         "value": "N=%lld"
+      },
+      "near sunrise": {
+        "value": "日の出ごろ"
+      },
+      "near sunset": {
+        "value": "日の入りごろ"
       },
       "network allowed": {
         "value": "ネットワークが許可されています"
@@ -8174,6 +8873,90 @@
       },
       "settings.about.version": {
         "value": "バージョン"
+      },
+      "settings.acknowledgements.data": {
+        "value": "データと画像"
+      },
+      "settings.acknowledgements.development": {
+        "value": "開発用コンポーネント"
+      },
+      "settings.acknowledgements.introduction": {
+        "value": "LiveMoon が使用するソフトウェアとデータのクレジットおよびライセンス表記です。元の表記は原文の言語で掲載しています。"
+      },
+      "settings.acknowledgements.software": {
+        "value": "ソフトウェアとフォント"
+      },
+      "settings.acknowledgements.source": {
+        "value": "出典とライセンス"
+      },
+      "settings.acknowledgements.source.clementine": {
+        "value": "Clementine UVVIS の反射率"
+      },
+      "settings.acknowledgements.source.composition": {
+        "value": "オプションの FeO / TiO₂ 組成データ"
+      },
+      "settings.acknowledgements.source.constellations": {
+        "value": "星座線 — d3-celestial"
+      },
+      "settings.acknowledgements.source.ephemeris": {
+        "value": "天体暦と参照データ"
+      },
+      "settings.acknowledgements.source.gaia": {
+        "value": "Gaia DR3 星表"
+      },
+      "settings.acknowledgements.source.geology": {
+        "value": "オプションの USGS 統一地質図"
+      },
+      "settings.acknowledgements.source.global_moon": {
+        "value": "月全体の画像と標高"
+      },
+      "settings.acknowledgements.source.hyg": {
+        "value": "HYG v3.8 星表"
+      },
+      "settings.acknowledgements.source.iau_robbins": {
+        "value": "月の地名とクレーターカタログ"
+      },
+      "settings.acknowledgements.source.kaguya_tc": {
+        "value": "オプションの Kaguya 地形カメラ画像"
+      },
+      "settings.acknowledgements.source.livemoon_carto": {
+        "value": "LiveMoon Carto フォント"
+      },
+      "settings.acknowledgements.source.lroc_nac": {
+        "value": "LROC NAC の画像と地形"
+      },
+      "settings.acknowledgements.source.lroc_wac": {
+        "value": "LROC WAC 画像"
+      },
+      "settings.acknowledgements.source.mission_flags": {
+        "value": "ミッション実施国の国旗"
+      },
+      "settings.acknowledgements.source.omat": {
+        "value": "Kaguya の光学成熟度 — 開発用評価"
+      },
+      "settings.acknowledgements.source.online_content": {
+        "value": "Wikipedia とオンラインの図版"
+      },
+      "settings.acknowledgements.source.photometry": {
+        "value": "月の測光"
+      },
+      "settings.acknowledgements.source.rust_standard_library": {
+        "value": "Rust 標準ライブラリ 1.93.1"
+      },
+      "settings.acknowledgements.source.sldem": {
+        "value": "LOLA / SELENE の地形"
+      },
+      "settings.acknowledgements.source.solar_system": {
+        "value": "太陽系のテクスチャとモデル"
+      },
+      "settings.acknowledgements.summary": {
+        "value": "データのクレジットとソフトウェアライセンス"
+      },
+      "settings.acknowledgements.title": {
+        "value": "謝辞"
+      },
+      "settings.acknowledgements.unavailable": {
+        "value": "謝辞を読み込めませんでした。"
       },
       "settings.action.cancel": {
         "value": "キャンセル"
@@ -10243,7 +11026,7 @@
         "value": "カバレッジが利用可能な地域のクローズアップ写真。 WACが必要です。"
       },
       "ui.atlas.layers.none": {
-        "value": "全然"
+        "value": "なし"
       },
       "ui.atlas.layers.opacity": {
         "value": "オーバーレイ不透明度"
@@ -10381,10 +11164,10 @@
         "value": "はっきりした"
       },
       "ui.atlas.measure.clear_hint": {
-        "value": "測定を削除し、描画を停止します。"
+        "value": "すべての点を削除します。月をタップして再開します。"
       },
       "ui.atlas.measure.close_path": {
-        "value": "閉じる"
+        "value": "領域を閉じる"
       },
       "ui.atlas.measure.delete_vertex": {
         "value": "削除"
@@ -10450,22 +11233,22 @@
         "value": "エンド"
       },
       "ui.atlas.measure.end_path": {
-        "value": "エンド"
+        "value": "完了"
       },
       "ui.atlas.measure.hint_area": {
         "value": "エリアを描画し、次に少なくとも3つのポイントをタップしてください。 最初のポイントをもう一度タップするか、閉じるを選択して完了してください。"
       },
       "ui.atlas.measure.hint_distance": {
-        "value": "「Draw line」を選択し、次に月の点をタップしてください。 「End」を選択してパスを完了してください。"
+        "value": "月をタップして測定を開始します。ドラッグで回転、ピンチで拡大・縮小します。"
       },
       "ui.atlas.measure.hint_drawing_area": {
         "value": "月をタップすると、少なくとも3ポイントが加算されます。 最初のポイントをもう一度タップするか、閉じるを選択して完了してください。"
       },
       "ui.atlas.measure.hint_drawing_distance": {
-        "value": "月をタップしてポイントを追加してください。 終了を選択して終了してください。 頂点をドラッグして調整してください。"
+        "value": "タップして点を追加します。始点をタップすると領域を閉じ、「完了」で経路を終了します。"
       },
       "ui.atlas.measure.hint_finished": {
-        "value": "測定を移動させるには四本の矢印ハンドルをドラッグし、形状を調整するには頂点をドラッグしてください。 Newは別の測定を開始します；Clearはそれを取り除き、描画を停止します。"
+        "value": "頂点をドラッグして調整するか、四方向矢印のハンドルで測定全体を移動します。「新しい測定」で最初から始めます。"
       },
       "ui.atlas.measure.hint_first": {
         "value": "月のポイントをタップして、道を作ってください。"
@@ -10499,6 +11282,9 @@
       },
       "ui.atlas.measure.minimum": {
         "value": "最低限"
+      },
+      "ui.atlas.measure.new": {
+        "value": "新しい測定"
       },
       "ui.atlas.measure.new.area": {
         "value": "新しいエリア"
@@ -11970,11 +12756,8 @@
       "ui.libration.visualization": {
         "value": "心に思い浮かべること"
       },
-      "ui.lightlab.ao": {
-        "value": "AOの強さ"
-      },
-      "ui.lightlab.appearance": {
-        "value": "外観"
+      "ui.lightlab.allowArtificial": {
+        "value": "人工的な照明を許可"
       },
       "ui.lightlab.area": {
         "value": "選択された領域"
@@ -12000,17 +12783,20 @@
       "ui.lightlab.cameraValue": {
         "value": "経度 %.1f°、緯度 %.1f°、距離 %.0f km を表示"
       },
-      "ui.lightlab.closestMiss": {
-        "value": "許容範囲内で一致しません。 最も近いアプローチ："
-      },
       "ui.lightlab.copyAngles": {
         "value": "これらの角度を自由形で使用してください"
       },
       "ui.lightlab.dateMode": {
         "value": "日付と時刻"
       },
+      "ui.lightlab.dateUnavailable": {
+        "value": "日付の検索に失敗"
+      },
       "ui.lightlab.display": {
         "value": "表示"
+      },
+      "ui.lightlab.earlier": {
+        "value": "前へ"
       },
       "ui.lightlab.earthshine": {
         "value": "Earthshine · 視認性向上"
@@ -12020,9 +12806,6 @@
       },
       "ui.lightlab.elevation": {
         "value": "太陽標高"
-      },
-      "ui.lightlab.end": {
-        "value": "UTC を終了"
       },
       "ui.lightlab.error.date": {
         "value": "現在、日付の照明はご利用いただけません。 サポートされている UTC 間隔: %@. グローバル時計でサポートされている時間を選択してください。"
@@ -12036,23 +12819,8 @@
       "ui.lightlab.exposure": {
         "value": "露出"
       },
-      "ui.lightlab.features": {
-        "value": "機能検索"
-      },
-      "ui.lightlab.featuresHint": {
-        "value": "スタジオ照明を回転させて、地形の特徴を特定してください。 この地図図の表示は、太陽光や時計に依存しません。"
-      },
-      "ui.lightlab.featuresSource": {
-        "value": "高さ由来の法線、8方向の水平線（AO）は20kmまで、曲率は4kmと12kmの曲率キュー。 AOは、コントラストが増幅されたスカイアクセス近似です。 サンプリングは表示された地形グリッドによって制限されます；エリアエッジは切り詰められた地平線カバレッジです。 イメージや縦の誇張は加えられていません。"
-      },
-      "ui.lightlab.findDates": {
-        "value": "照明角度の日付を検索"
-      },
       "ui.lightlab.fixedArea": {
         "value": "384×384kmのフットプリントを固定しました。 地球儀をタップしてフレームを配置し、次にその領域を検査してください。"
-      },
-      "ui.lightlab.freeHint": {
-        "value": "独立した照明シナリオ。 これらの角度には実際の日付の類似がない可能性があります。"
       },
       "ui.lightlab.freeMode": {
         "value": "自由形"
@@ -12072,14 +12840,26 @@
       "ui.lightlab.height": {
         "value": "表面標高"
       },
+      "ui.lightlab.imageTime": {
+        "value": "画像の時刻"
+      },
       "ui.lightlab.inspectArea": {
         "value": "選択された領域を検査してください"
+      },
+      "ui.lightlab.later": {
+        "value": "後へ"
       },
       "ui.lightlab.latitude": {
         "value": "緯度 N"
       },
       "ui.lightlab.lighting": {
         "value": "照明"
+      },
+      "ui.lightlab.lightingInfo": {
+        "value": "照明について"
+      },
+      "ui.lightlab.lightingInfo.message": {
+        "value": "自然照明は月の実際の太陽経路に従います。人工照明をオンにすると、自然には生じない位置も含め、太陽を自由に配置できます。"
       },
       "ui.lightlab.limits": {
         "value": "直射日光と地形の影。 相対的な明るさのみ：校正されたアルベド、フィットしたHapkeモデル、またはリアルタイムレンダラーにおける相互反射はありません。 Dated-globe Earthshine は、簡略化された地球とディスプレイブーストを使用します。 Eclipseディスプレイはアプリの概算大気モデルを再利用し、光輸送は校正されていません。 有限太陽円盤は10段階の視認性レベルを有しています。 日付検索はサンプリングされた最も近いアプローチを洗練させますが、地球の観測可能性は確立されません。"
@@ -12089,6 +12869,12 @@
       },
       "ui.lightlab.loadingDetail": {
         "value": "細かい地形を読み込み中..."
+      },
+      "ui.lightlab.loadingLighting": {
+        "value": "照明を読み込み中…"
+      },
+      "ui.lightlab.loadingSunPath": {
+        "value": "実際の太陽経路を読み込み中…"
       },
       "ui.lightlab.localGeometry": {
         "value": "選択されたエリア：選択された座標を中心とした固定384kmのフットプリント。 ソースの解像度は上に示されています。 真の起伏と月の曲率。 琥珀色の不確実性が、作物を離れる透明な光線を示します。"
@@ -12102,14 +12888,23 @@
       "ui.lightlab.lookAtPoint": {
         "value": "選択した点をご覧ください"
       },
+      "ui.lightlab.manualLight": {
+        "value": "手動照明"
+      },
       "ui.lightlab.markings": {
         "value": "表面のマーキング"
       },
-      "ui.lightlab.matches": {
-        "value": "許容範囲内で最も近いアプローチ。 グローバル時計を読み込むにはタップしてください。"
+      "ui.lightlab.matchingDate": {
+        "value": "日付を検索中…"
       },
-      "ui.lightlab.noEarthFilter": {
-        "value": "カメラは無料です。 結果は地球からの可視性をフィルタリングしません。"
+      "ui.lightlab.nextDate": {
+        "value": "次の一致日時"
+      },
+      "ui.lightlab.nextDateInfo": {
+        "value": "現在時刻以降の一致を許容誤差 0.25° で検索します。利用可能な日付に限られ、地球からの可視性は別です。"
+      },
+      "ui.lightlab.noFutureMatch": {
+        "value": "収録期間内に一致なし"
       },
       "ui.lightlab.oblique": {
         "value": "斜めの"
@@ -12126,6 +12921,12 @@
       "ui.lightlab.pathTracing": {
         "value": "パストレーシング"
       },
+      "ui.lightlab.previewLighting": {
+        "value": "この照明をプレビュー"
+      },
+      "ui.lightlab.previewMode": {
+        "value": "プレビュー"
+      },
       "ui.lightlab.reflected": {
         "value": "反射光"
       },
@@ -12138,23 +12939,17 @@
       "ui.lightlab.scene": {
         "value": "地形"
       },
-      "ui.lightlab.search": {
-        "value": "最も近い日付を探す"
+      "ui.lightlab.scrubHint": {
+        "value": "地形の下で前後にドラッグします。短い移動で微調整し、長い移動で日単位に進めます。"
       },
-      "ui.lightlab.searchCopyAngles": {
-        "value": "日付/時刻の照明角度を使用してください"
-      },
-      "ui.lightlab.searchHint": {
-        "value": "選択した表面点で、球面角誤差を使用して、以下に示すアクティブ照明角度を検索してください。 最大5年; UTC."
+      "ui.lightlab.scrubInfo": {
+        "value": "バーでプレビュー日時を変更します。太陽の高度・方位と月食の照明は同じ時刻を使用します。指を離すと照明が固定されます。「この日時を使用」でアプリの時計に反映します。手動照明では角度を個別に調整できます。"
       },
       "ui.lightlab.selectHint": {
         "value": "地球儀をタップするか、座標を入力してください。 ピッキングは参照球体を使用します；誤差は月縁付近で増大します。"
       },
       "ui.lightlab.shadows": {
         "value": "地形が影を落とす"
-      },
-      "ui.lightlab.sharedAppearance": {
-        "value": "右側のコントロールもここで適用されます。 均一な光が太陽光を上書きし、表面の詳細を示します。 エクリプスディスプレイは、地球を全体の日時に配置します。"
       },
       "ui.lightlab.sharedClock": {
         "value": "上記のグローバルクロックを使用します。 UTCは月における太陽光受容時間です。"
@@ -12168,20 +12963,11 @@
       "ui.lightlab.sources": {
         "value": "データおよびモデルの制限"
       },
-      "ui.lightlab.start": {
-        "value": "UTC開始"
-      },
-      "ui.lightlab.studioAzimuth": {
-        "value": "スタジオライトの方位"
-      },
-      "ui.lightlab.sunlight": {
-        "value": "日光"
+      "ui.lightlab.sunBelowHorizon": {
+        "value": "太陽は基準地平線の下にあります"
       },
       "ui.lightlab.surfacePoint": {
         "value": "選択された表面点"
-      },
-      "ui.lightlab.terrainBlend": {
-        "value": "地形ブレンド"
       },
       "ui.lightlab.terrainMeshDEM": {
         "value": "既存のリム DEM · %.0f m メッシュ間隔。 真の起伏と曲線。"
@@ -12189,8 +12975,11 @@
       "ui.lightlab.title": {
         "value": "光の実験室"
       },
-      "ui.lightlab.tolerance": {
-        "value": "寛容"
+      "ui.lightlab.updatingDate": {
+        "value": "更新中…"
+      },
+      "ui.lightlab.useDate": {
+        "value": "この日時を使用"
       },
       "ui.lightlab.viewportHint": {
         "value": "月面地形照明 軌道へドラッグし、ピンチでズームし、2本指でパンし、ひねってロールし、ダブルタップしてリセットしてください。 地球儀をタップして点を選択してください。"
@@ -13024,7 +13813,7 @@
         "value": "このカテゴリには保存された装備がありません。"
       },
       "ui.observe.equipment.none_saved_selection": {
-        "value": "全然"
+        "value": "なし"
       },
       "ui.observe.equipment.reducer": {
         "value": "還元剤"
@@ -13068,8 +13857,17 @@
       "ui.observe.eyepiece.catalog.title": {
         "value": "接眼レンズカタログ"
       },
+      "ui.observe.field.drag_help": {
+        "value": "視野をドラッグして月面上の位置を調整します。"
+      },
       "ui.observe.fov.blackout": {
         "value": "FOV外でブラックアウト"
+      },
+      "ui.observe.image.camera_help": {
+        "value": "「管理する」でカメラを変更します。"
+      },
+      "ui.observe.image.field": {
+        "value": "カメラの視野"
       },
       "ui.observe.image.fov_help": {
         "value": "カメラフレームをドラッグして位置を調整してください。 対象を変更するには月をタップしてください；Atlasで検索するには「ターゲットを選択」を使用してください。"
@@ -13702,10 +14500,10 @@
         "value": "構成"
       },
       "ui.observe.manage.create_configuration_help": {
-        "value": "Manage を使用して構成を組み立て、保存します。"
+        "value": "「管理する」で機材構成を組み合わせて保存します。"
       },
       "ui.observe.manage.create_rig": {
-        "value": "リグを作成"
+        "value": "機材構成を作成"
       },
       "ui.observe.manage.delete": {
         "value": "削除"
@@ -13732,7 +14530,7 @@
         "value": "空いている"
       },
       "ui.observe.manage.load_rig": {
-        "value": "負荷"
+        "value": "読み込む"
       },
       "ui.observe.manage.missing_equipment": {
         "value": "一部の機器は、私の機器にもうありません。"
@@ -13771,7 +14569,7 @@
         "value": "保存された構成"
       },
       "ui.observe.manage.saved_rigs": {
-        "value": "保存されたイメージングリグ"
+        "value": "保存済みの撮影用機材構成"
       },
       "ui.observe.manage.scope_short": {
         "value": "スコープ / レンズ"
@@ -13808,6 +14606,75 @@
       },
       "ui.observe.mode.visual": {
         "value": "映像"
+      },
+      "ui.observe.rig.current_setup": {
+        "value": "現在の機材構成"
+      },
+      "ui.observe.rig.default_image": {
+        "value": "撮影用機材構成"
+      },
+      "ui.observe.rig.default_visual": {
+        "value": "眼視観測用機材構成"
+      },
+      "ui.observe.rig.name": {
+        "value": "機材構成名"
+      },
+      "ui.observe.rig.rename": {
+        "value": "機材構成の名前を変更"
+      },
+      "ui.observe.rig.save_name": {
+        "value": "名前を保存"
+      },
+      "ui.observe.setup.accessory_help": {
+        "value": "バローレンズやレデューサーを使う場合は選択します。使わない場合は「なし」で続けます。"
+      },
+      "ui.observe.setup.add_accessory": {
+        "value": "アクセサリーを追加"
+      },
+      "ui.observe.setup.add_stage": {
+        "value": "機器を追加"
+      },
+      "ui.observe.setup.after_save": {
+        "value": "機材構成は「構成」に保存されます。「管理する」で機材構成を切り替えたり編集したりできます。"
+      },
+      "ui.observe.setup.camera_help": {
+        "value": "撮影に使用するカメラを追加して選択します。"
+      },
+      "ui.observe.setup.configurations_help": {
+        "value": "保存した機材構成を選択、編集、削除します。"
+      },
+      "ui.observe.setup.eyepiece_help": {
+        "value": "眼視観測に使用する接眼レンズを追加して選択します。"
+      },
+      "ui.observe.setup.library_help": {
+        "value": "所有している望遠鏡、レンズ、接眼レンズ、カメラ、アクセサリーを保存してください。"
+      },
+      "ui.observe.setup.next": {
+        "value": "続ける"
+      },
+      "ui.observe.setup.replay": {
+        "value": "セットアップガイド"
+      },
+      "ui.observe.setup.replay_hint": {
+        "value": "機材の設定ガイドを最初からやり直します。保存済みの機材と機材構成は保持されます。"
+      },
+      "ui.observe.setup.rig_help": {
+        "value": "「私の装備」の機材を組み合わせて、眼視観測用または撮影用の機材構成を作成します。"
+      },
+      "ui.observe.setup.rig_stage": {
+        "value": "機材構成を作成"
+      },
+      "ui.observe.setup.start": {
+        "value": "自分の機材を設定"
+      },
+      "ui.observe.setup.step": {
+        "value": "%2$lld ステップ中 %1$lld"
+      },
+      "ui.observe.setup.telescope_help": {
+        "value": "望遠鏡またはレンズを追加して、下から選択します。カタログを検索するか、仕様を入力してください。"
+      },
+      "ui.observe.setup.title": {
+        "value": "機材を設定"
       },
       "ui.observe.visual.add_eyepiece_help": {
         "value": "管理で接眼レンズを追加"
@@ -13885,7 +14752,7 @@
         "value": "動的レンダリング · 30 fps"
       },
       "ui.terrain.dynamic30Hint": {
-        "value": "HDR および Light Lab の太陽光エリアビュー用。 モーション中にプレビュー照明と適応解像度を使用し、シーンが停止した際に完全なディテールを復元します。 地形データおよびフルクオリティのエクスポートは変更されません。"
+        "value": "HDRと光の実験室の日照ビュー用です。動いている間はプレビュー照明と適応解像度を使用し、シーンが停止するとすべての詳細を復元します。地形データとフル品質の書き出しは変更されません。"
       },
       "ui.terrain.refiningSurface": {
         "value": "表面の精製..."
@@ -14249,6 +15116,12 @@
       },
       "≥ 0.35": {
         "value": "≥ 0.35"
+      },
+      "ui.lightlab.responsiveRendering": {
+        "value": "描画の安定化を高速化"
+      },
+      "ui.lightlab.responsiveRenderingHint": {
+        "value": "ソフトシャドウの輪郭を近似して、画像の解像度を保ったまま描画が安定するまでの時間を短縮します。影を最高品質で表示するにはオフにしてください。保存画像と照明診断には最高品質が使用されます。"
       }
     },
     "Viewport": {
@@ -14282,7 +15155,7 @@
         "value": "MoonIOSTest"
       },
       "NSCameraUsageDescription": {
-        "value": "AR 月ガイドはカメラを使用し、周囲の映像に予測された月の方向を表示します。画像は記録されません。"
+        "value": "カメラを使って観測記録用の写真を撮影し、ARガイドで月の予測方向を表示します。"
       },
       "NSLocationWhenInUseUsageDescription": {
         "value": "月面の照明と向きを正確に表示するために、現在地を使用します。"
