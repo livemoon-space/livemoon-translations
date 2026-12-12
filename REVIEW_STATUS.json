@@ -1,9 +1,9 @@
 {
-  "catalogue_date": "2026-11-30",
-  "source_sha256": "dd9fc27dc9d6b6fb08da6eb7f9cffb1fcd09eb4e5e6bff04eecbb8626bacc958",
-  "entries_per_language": 4760,
+  "catalogue_date": "2026-12-12",
+  "source_sha256": "25ad8c34735527e54daee7b5deafce51ac9b84bc59f92c8685c85e21724b487b",
+  "entries_per_language": 5051,
   "tables": {
-    "Localizable": 4749,
+    "Localizable": 5040,
     "Viewport": 7,
     "InfoPlist": 4
   },
@@ -30,7 +30,7 @@
     }
   },
   "initial_translation": "Apple on-device Translation; source text processed locally.",
-  "editorial_corrections": "Core controls, lunar phases, compass and coordinate abbreviations, astronomy terminology, permission prompts, plurals, format placeholders, scientific notation and identified numerical captions.",
+  "editorial_corrections": "Core controls, lunar phases, compass and coordinate abbreviations, astronomy terminology, permission prompts, plurals, format placeholders, scientific notation and identified numerical captions. Settings acknowledgements navigation, explanatory text and app-authored source headings were added in all five languages; legal notices retain their original wording. The December 12 update covers observing logbook controls and PDF labels, lunar geometry and sky-quality terminology, equipment setup, Light Lab rendering controls, the changed terrain hint and the camera permission prompt. Related None, Manage, Load and equipment labels were corrected.",
   "release_policy": "Reviewed pinned imports are compiled into native app releases. Community changes are not downloaded by the running app.",
   "checks": {
     "data_validation": "passed",
@@ -43,6 +43,15 @@
       "ja",
       "de"
     ],
-    "english_fallback": "passed"
+    "english_fallback": "passed",
+    "debug_in_process_switching": "passed",
+    "logbook_and_equipment_formatting": "passed"
+  },
+  "latest_update": {
+    "newly_translated_entries": 254,
+    "changed_english_entries_retranslated": 2,
+    "related_existing_entries_corrected": 8,
+    "method": "Apple on-device Translation with editorial corrections; two late Light Lab additions translated editorially.",
+    "native_speaker_review": "pending"
   }
 }

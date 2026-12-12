@@ -1,6 +1,6 @@
 {
   "locale": "zh-Hans",
-  "source_sha256": "dd9fc27dc9d6b6fb08da6eb7f9cffb1fcd09eb4e5e6bff04eecbb8626bacc958",
+  "source_sha256": "25ad8c34735527e54daee7b5deafce51ac9b84bc59f92c8685c85e21724b487b",
   "tables": {
     "Localizable": {
       "": {
@@ -149,6 +149,18 @@
       },
       "%@ UTC": {
         "value": "%@ UTC"
+      },
+      "%@ after sunrise": {
+        "value": "日出后 %@"
+      },
+      "%@ after sunset": {
+        "value": "日落后 %@"
+      },
+      "%@ before sunrise": {
+        "value": "日出前 %@"
+      },
+      "%@ before sunset": {
+        "value": "日落前 %@"
       },
       "%@ below": {
         "value": "%@以下"
@@ -6957,6 +6969,9 @@
       "Topographic limb mode requires installed fine terrain data.": {
         "value": "地形月缘模式需要安装精细地形数据。"
       },
+      "Toronto (example)": {
+        "value": "多伦多（示例）"
+      },
       "Toronto, ON": {
         "value": "多伦多，安大略省"
       },
@@ -7010,6 +7025,9 @@
       },
       "Triton": {
         "value": "特里同"
+      },
+      "True bearing %@ degrees, %@": {
+        "value": "真方位角 %1$@ 度，%2$@"
       },
       "True bearing %lld degrees, %@": {
         "value": "真正的轴承%1$lld度，%2$@"
@@ -7884,6 +7902,681 @@
       "location.status.unknown": {
         "value": "位置权限状态不可用。"
       },
+      "logbook.action.new": {
+        "value": "新建"
+      },
+      "logbook.action.select": {
+        "value": "选择"
+      },
+      "logbook.add_target": {
+        "value": "将目标添加到本次观测"
+      },
+      "logbook.add_target_heading": {
+        "value": "添加目标"
+      },
+      "logbook.add_view": {
+        "value": "添加此视图"
+      },
+      "logbook.added_to_page": {
+        "value": "已添加到页面"
+      },
+      "logbook.autosave.help": {
+        "value": "更改会自动保存。"
+      },
+      "logbook.camera.access_message": {
+        "value": "在“设置”中允许 LiveMoon 访问相机，以便直接拍照并保存到观测日志。"
+      },
+      "logbook.camera.access_title": {
+        "value": "允许相机访问"
+      },
+      "logbook.camera.take_photo": {
+        "value": "拍照"
+      },
+      "logbook.camera.unavailable": {
+        "value": "此设备没有可用的相机。您可以从照片图库添加照片。"
+      },
+      "logbook.camera_photo": {
+        "value": "相机照片"
+      },
+      "logbook.capture.area": {
+        "value": "截取区域"
+      },
+      "logbook.capture.back": {
+        "value": "返回观测日志"
+      },
+      "logbook.capture.disc": {
+        "value": "仅月面圆盘"
+      },
+      "logbook.capture.disc_help": {
+        "value": "“月面圆盘”仅截取月球，不包含视场（FOV）、标签和天空叠加图层。"
+      },
+      "logbook.capture.frame_action": {
+        "value": "取景并截取"
+      },
+      "logbook.capture.frame_help": {
+        "value": "调整实时视口和时钟，然后添加所选视图。"
+      },
+      "logbook.capture.frame_title": {
+        "value": "调整取景范围"
+      },
+      "logbook.capture.open_stage": {
+        "value": "预览并截取"
+      },
+      "logbook.capture.preview": {
+        "value": "视图已就绪，可以截取"
+      },
+      "logbook.capture.return": {
+        "value": "书写和绘图"
+      },
+      "logbook.capture.stage": {
+        "value": "准备截取"
+      },
+      "logbook.capture.stage_help": {
+        "value": "整个月面位于此画面中央。已启用的标签和视口叠加图层也会包含在内。调整上方的时钟，然后将此视图添加到所选图版。"
+      },
+      "logbook.capture.timestamp": {
+        "value": "截取时刻：%@"
+      },
+      "logbook.capture.viewport": {
+        "value": "视口"
+      },
+      "logbook.capture_into": {
+        "value": "截取到观测日志"
+      },
+      "logbook.catalogue": {
+        "value": "目标目录"
+      },
+      "logbook.catalogue_id": {
+        "value": "目录标识符"
+      },
+      "logbook.choose_session": {
+        "value": "选择观测场次"
+      },
+      "logbook.cloud_percent": {
+        "value": "云量"
+      },
+      "logbook.coordinates": {
+        "value": "%@°%@, %@°%@"
+      },
+      "logbook.corrected_sky_quality": {
+        "value": "观测者校正的天空质量"
+      },
+      "logbook.corrected_values": {
+        "value": "观测者的修改会随此条目保存。原始自动值保留在可编辑归档中。"
+      },
+      "logbook.dark_mode": {
+        "value": "深色观测日志"
+      },
+      "logbook.delete.action": {
+        "value": "删除"
+      },
+      "logbook.delete.confirm": {
+        "value": "删除观测记录？"
+      },
+      "logbook.delete.many_message": {
+        "value": "删除 %ld 条观测记录及其在此窗口中的截取图像、绘图和草稿？此操作无法撤销。"
+      },
+      "logbook.delete.one_message": {
+        "value": "删除“%@”及其在此窗口中的截取图像、绘图和草稿？此操作无法撤销。"
+      },
+      "logbook.delete.selected": {
+        "value": "删除所选观测记录"
+      },
+      "logbook.delete_observation": {
+        "value": "删除观测记录"
+      },
+      "logbook.deselect_all": {
+        "value": "全部取消选择"
+      },
+      "logbook.details": {
+        "value": "条目详情"
+      },
+      "logbook.dew_point": {
+        "value": "露点"
+      },
+      "logbook.direction.east": {
+        "value": "东"
+      },
+      "logbook.direction.north": {
+        "value": "北"
+      },
+      "logbook.direction.south": {
+        "value": "南"
+      },
+      "logbook.direction.west": {
+        "value": "西"
+      },
+      "logbook.done_editing": {
+        "value": "完成编辑"
+      },
+      "logbook.done_selecting": {
+        "value": "完成"
+      },
+      "logbook.done_writing": {
+        "value": "完成书写"
+      },
+      "logbook.edit_conditions": {
+        "value": "编辑观测条件"
+      },
+      "logbook.edit_details": {
+        "value": "编辑详情"
+      },
+      "logbook.edit_equipment": {
+        "value": "编辑设备和光学器件"
+      },
+      "logbook.edit_equipment_help": {
+        "value": "编辑此条目的数值。设备库保持不变。"
+      },
+      "logbook.editing_details": {
+        "value": "正在编辑观测详情"
+      },
+      "logbook.end": {
+        "value": "结束时间"
+      },
+      "logbook.entries": {
+        "value": "观测记录"
+      },
+      "logbook.entry_details": {
+        "value": "编辑条目详情"
+      },
+      "logbook.entry_position": {
+        "value": "第 %1$ld 条，共 %2$ld 条"
+      },
+      "logbook.entry_title": {
+        "value": "条目标题"
+      },
+      "logbook.export.notes": {
+        "value": "观测笔记和详情"
+      },
+      "logbook.export.recorded_epoch": {
+        "value": "记录时间（UTC）"
+      },
+      "logbook.export_archive": {
+        "value": "导出可编辑的存档"
+      },
+      "logbook.export_pdf": {
+        "value": "导出 PDF"
+      },
+      "logbook.export_session": {
+        "value": "导出本次观测"
+      },
+      "logbook.export_share": {
+        "value": "导出、打印或共享"
+      },
+      "logbook.field_appearance": {
+        "value": "野外使用的深色纸张"
+      },
+      "logbook.fov_height": {
+        "value": "垂直视场（°）"
+      },
+      "logbook.fov_width": {
+        "value": "水平视场（°）"
+      },
+      "logbook.generated.add": {
+        "value": "添加自动视图"
+      },
+      "logbook.generated.below_horizon": {
+        "value": "地平线以下 · 局部放大图"
+      },
+      "logbook.generated.choose_site": {
+        "value": "在“编辑详情”中选择观测地点，以生成天空视图。"
+      },
+      "logbook.generated.constellations": {
+        "value": "星座线"
+      },
+      "logbook.generated.custom_view": {
+        "value": "添加自定义视图"
+      },
+      "logbook.generated.disc_fov_help": {
+        "value": "此月面圆盘上显示了记录的视场（FOV）轮廓。“取景并截取”会添加不含叠加内容的月面圆盘图像。"
+      },
+      "logbook.generated.error": {
+        "value": "无法生成天空视图。请重试。"
+      },
+      "logbook.generated.field_caption": {
+        "value": "100° × 73.4° · 说明性地平线"
+      },
+      "logbook.generated.fov_original_help": {
+        "value": "轮廓已包含在原始截取图像中。新截取的视场（FOV）图像可切换显示或隐藏轮廓。"
+      },
+      "logbook.generated.fov_outline": {
+        "value": "视场（FOV）轮廓"
+      },
+      "logbook.generated.illumination": {
+        "value": "照亮 %.1f%% · 局部放大图"
+      },
+      "logbook.generated.labels": {
+        "value": "标签"
+      },
+      "logbook.generated.lines_short": {
+        "value": "线条"
+      },
+      "logbook.generated.loading": {
+        "value": "正在生成天空视图…"
+      },
+      "logbook.generated.moon_inset": {
+        "value": "放大的月亮"
+      },
+      "logbook.generated.refresh": {
+        "value": "刷新自动视图"
+      },
+      "logbook.generated.stale": {
+        "value": "条目的时间或地点已经改变。准备就绪后刷新自动视图。"
+      },
+      "logbook.header.automatic": {
+        "value": "自动填充"
+      },
+      "logbook.header.edited": {
+        "value": "已编辑"
+      },
+      "logbook.header.optical_train": {
+        "value": "光路配置"
+      },
+      "logbook.header.position_air": {
+        "value": "位置和大气"
+      },
+      "logbook.header.reference": {
+        "value": "条目%@"
+      },
+      "logbook.header.sky_conditions": {
+        "value": "天空状况"
+      },
+      "logbook.header.title": {
+        "value": "月球观测日志"
+      },
+      "logbook.humidity": {
+        "value": "湿度"
+      },
+      "logbook.index": {
+        "value": "观测日志索引"
+      },
+      "logbook.invalid_end": {
+        "value": "结束时间必须在观测开始之后。"
+      },
+      "logbook.invalid_record": {
+        "value": "保存前请检查条目的时间、天气、设备和月球参数。"
+      },
+      "logbook.invalid_weather": {
+        "value": "请检查天气测量值：百分比须在 0–100 之间，风速不能为负数。"
+      },
+      "logbook.libration_latitude": {
+        "value": "天平动纬度（°）"
+      },
+      "logbook.libration_longitude": {
+        "value": "天平动经度（°）"
+      },
+      "logbook.mark_image": {
+        "value": "标记图像"
+      },
+      "logbook.mark_image_help": {
+        "value": "在图像上绘图。在页面上移动图像或调整其大小时，这些标记会随图像一起变化。"
+      },
+      "logbook.measured_weather": {
+        "value": "观测者测量和校正"
+      },
+      "logbook.method": {
+        "value": "观测方法"
+      },
+      "logbook.method.binoculars": {
+        "value": "双筒望远镜"
+      },
+      "logbook.method.imaging": {
+        "value": "天文摄影"
+      },
+      "logbook.method.telescope": {
+        "value": "望远镜"
+      },
+      "logbook.method.unaidedEye": {
+        "value": "肉眼"
+      },
+      "logbook.model_run": {
+        "value": "天空质量模型运行时间"
+      },
+      "logbook.moon_options": {
+        "value": "月球图像截取"
+      },
+      "logbook.mounted.freehand": {
+        "value": "徒手绘图"
+      },
+      "logbook.mounted.help": {
+        "value": "选择视图进行标注，或打开空白草图进行徒手绘图。"
+      },
+      "logbook.mounted_views": {
+        "value": "已插入的视图和照片"
+      },
+      "logbook.new_session": {
+        "value": "开始新的观测场次"
+      },
+      "logbook.next_entry": {
+        "value": "下一个条目"
+      },
+      "logbook.next_target": {
+        "value": "本次观测的下一个目标"
+      },
+      "logbook.none": {
+        "value": "无"
+      },
+      "logbook.object.down": {
+        "value": "向下移动"
+      },
+      "logbook.object.larger": {
+        "value": "变大"
+      },
+      "logbook.object.left": {
+        "value": "向左移动"
+      },
+      "logbook.object.right": {
+        "value": "向右移动"
+      },
+      "logbook.object.smaller": {
+        "value": "变小"
+      },
+      "logbook.object.up": {
+        "value": "向上移动"
+      },
+      "logbook.objective": {
+        "value": "观测目标（可选）"
+      },
+      "logbook.observation_details": {
+        "value": "目标、日期和地点"
+      },
+      "logbook.observer": {
+        "value": "观测者"
+      },
+      "logbook.observer_estimate": {
+        "value": "观测者估计"
+      },
+      "logbook.open": {
+        "value": "打开观测日志"
+      },
+      "logbook.overview.age": {
+        "value": "月龄 %@ 天"
+      },
+      "logbook.overview.age_label": {
+        "value": "月龄（天）"
+      },
+      "logbook.overview.age_short": {
+        "value": "月龄 %@ 天"
+      },
+      "logbook.overview.colongitude": {
+        "value": "余经度 %@°"
+      },
+      "logbook.overview.colongitude_short": {
+        "value": "余经度 %@°"
+      },
+      "logbook.overview.libration": {
+        "value": "%@°%@"
+      },
+      "logbook.page.free_text": {
+        "value": "页面上的文本"
+      },
+      "logbook.page.images": {
+        "value": "图像和草图"
+      },
+      "logbook.page.notes": {
+        "value": "观测笔记和详情"
+      },
+      "logbook.page.observation": {
+        "value": "观测日志"
+      },
+      "logbook.page.sketch": {
+        "value": "草图页面"
+      },
+      "logbook.page.sketch_hint": {
+        "value": "在此绘图或标注图像"
+      },
+      "logbook.page_tools": {
+        "value": "页面工具"
+      },
+      "logbook.paper.a4": {
+        "value": "A4"
+      },
+      "logbook.paper.letter": {
+        "value": "美国 Letter"
+      },
+      "logbook.paper_size": {
+        "value": "纸张尺寸"
+      },
+      "logbook.plate.blank": {
+        "value": "空白草图"
+      },
+      "logbook.plate.custom": {
+        "value": "自定义视图"
+      },
+      "logbook.plate.disc": {
+        "value": "月面圆盘"
+      },
+      "logbook.plate.empty": {
+        "value": "空白"
+      },
+      "logbook.plate.fov": {
+        "value": "FOV"
+      },
+      "logbook.plate.hint": {
+        "value": "插入截取图像或照片，或在圆内绘图"
+      },
+      "logbook.plate.open_sketch": {
+        "value": "打开草图"
+      },
+      "logbook.plate.populated": {
+        "value": "已填充"
+      },
+      "logbook.plate.sketch": {
+        "value": "草图"
+      },
+      "logbook.plate.styles": {
+        "value": "视图样式"
+      },
+      "logbook.plate.wide": {
+        "value": "广角视图"
+      },
+      "logbook.plates": {
+        "value": "图版"
+      },
+      "logbook.position_summary": {
+        "value": "高度 %@° · 方位 %@°"
+      },
+      "logbook.predicted": {
+        "value": "预测"
+      },
+      "logbook.predicted_seeing": {
+        "value": "预测视宁度"
+      },
+      "logbook.predicted_transparency": {
+        "value": "预测大气透明度"
+      },
+      "logbook.previous_conditions": {
+        "value": "来自上次观测"
+      },
+      "logbook.previous_entry": {
+        "value": "上一个条目"
+      },
+      "logbook.print": {
+        "value": "打印"
+      },
+      "logbook.print.auto_short": {
+        "value": "自动"
+      },
+      "logbook.print.date": {
+        "value": "%1$@ · %2$@ UTC (%3$@ %4$@)"
+      },
+      "logbook.print.field_filter": {
+        "value": "视场 / 滤镜"
+      },
+      "logbook.print.field_sketch": {
+        "value": "观测草图"
+      },
+      "logbook.print.masthead": {
+        "value": "月球观测日志"
+      },
+      "logbook.print.notes_continue": {
+        "value": "续见后续页面"
+      },
+      "logbook.print.notes_continued": {
+        "value": "观测笔记（续）"
+      },
+      "logbook.print.photo": {
+        "value": "照片"
+      },
+      "logbook.print.plate_key": {
+        "value": "图版说明"
+      },
+      "logbook.print.plate_title": {
+        "value": "图版 %1$@ - %2$@"
+      },
+      "logbook.print.transparency": {
+        "value": "透明度 %@"
+      },
+      "logbook.programme": {
+        "value": "观测计划"
+      },
+      "logbook.programme.al_lunar": {
+        "value": "Astronomical League · Lunar"
+      },
+      "logbook.programme.al_lunar_ii": {
+        "value": "Astronomical League · Lunar II"
+      },
+      "logbook.programme.lunar_100": {
+        "value": "Charles Wood · Lunar 100"
+      },
+      "logbook.programme.rasc_explore": {
+        "value": "RASC · Explore the Moon"
+      },
+      "logbook.programme.rasc_williamson": {
+        "value": "RASC · Isabel Williamson Lunar"
+      },
+      "logbook.programme_help": {
+        "value": "记录观测计划和任务编号。认证由该计划的组织者审核。"
+      },
+      "logbook.programme_rules": {
+        "value": "计划要求"
+      },
+      "logbook.quick.expand": {
+        "value": "打开完整观测日志"
+      },
+      "logbook.quick.saved": {
+        "value": "观测记录已保存"
+      },
+      "logbook.quick.title": {
+        "value": "快速记录"
+      },
+      "logbook.record_details": {
+        "value": "观测详情"
+      },
+      "logbook.record_end": {
+        "value": "记录结束时间"
+      },
+      "logbook.refresh_weather": {
+        "value": "刷新此条目的天气数据"
+      },
+      "logbook.rendering_time": {
+        "value": "渲染视图 · %@ UTC"
+      },
+      "logbook.retrieved": {
+        "value": "获取时间"
+      },
+      "logbook.seeing_corrected": {
+        "value": "视宁度 %d/5 · 已调整"
+      },
+      "logbook.seeing_predicted": {
+        "value": "视宁度 %d/5 · 预测"
+      },
+      "logbook.select": {
+        "value": "选择条目"
+      },
+      "logbook.select_all": {
+        "value": "全部选择"
+      },
+      "logbook.selected_count": {
+        "value": "已选择 %ld 项"
+      },
+      "logbook.sensor_height": {
+        "value": "传感器高度（像素）"
+      },
+      "logbook.sensor_width": {
+        "value": "传感器宽度（像素）"
+      },
+      "logbook.session": {
+        "value": "观测场次"
+      },
+      "logbook.session_name": {
+        "value": "观测场次名称（可选）"
+      },
+      "logbook.show_on_page": {
+        "value": "在页面上显示"
+      },
+      "logbook.sky_summary": {
+        "value": "视宁度 %d/5 · 大气透明度 %d/5"
+      },
+      "logbook.source_information": {
+        "value": "自动数据来源信息"
+      },
+      "logbook.swipe_to_delete.help": {
+        "value": "在条目上向左滑动以将其删除。"
+      },
+      "logbook.tap_edit": {
+        "value": "点击编辑"
+      },
+      "logbook.task_id": {
+        "value": "目标或任务编号"
+      },
+      "logbook.temperature": {
+        "value": "温度"
+      },
+      "logbook.title": {
+        "value": "观测日志"
+      },
+      "logbook.transparency_corrected": {
+        "value": "大气透明度 %d/5 · 已调整"
+      },
+      "logbook.transparency_predicted": {
+        "value": "大气透明度 %d/5 · 预测"
+      },
+      "logbook.viewport_added": {
+        "value": "已截取并保存到此条目"
+      },
+      "logbook.viewport_not_added": {
+        "value": "预览·未添加到此条目中"
+      },
+      "logbook.viewport_preview": {
+        "value": "视口预览"
+      },
+      "logbook.viewport_refresh": {
+        "value": "刷新视口预览"
+      },
+      "logbook.weather": {
+        "value": "天气状况"
+      },
+      "logbook.weather.current": {
+        "value": "报告的天气"
+      },
+      "logbook.weather.forecast": {
+        "value": "天气预报"
+      },
+      "logbook.weather.sample": {
+        "value": "示例天气"
+      },
+      "logbook.weather_attribution": {
+        "value": "天气数据来源署名"
+      },
+      "logbook.weather_kind": {
+        "value": "天气数据类型"
+      },
+      "logbook.weather_source": {
+        "value": "天气来源"
+      },
+      "logbook.weather_time": {
+        "value": "天气数据有效时刻"
+      },
+      "logbook.wind_direction": {
+        "value": "风向"
+      },
+      "logbook.wind_speed": {
+        "value": "风速"
+      },
+      "logbook.write_note": {
+        "value": "写笔记"
+      },
       "lon=%.4f lat=%.4f zoom=%.3f": {
         "value": "lon=%.4f lat=%.4f zoom=%.3f"
       },
@@ -7916,6 +8609,12 @@
       },
       "n=%lld": {
         "value": "N=%lld"
+      },
+      "near sunrise": {
+        "value": "日出前后"
+      },
+      "near sunset": {
+        "value": "日落前后"
       },
       "network allowed": {
         "value": "网络允许"
@@ -8174,6 +8873,90 @@
       },
       "settings.about.version": {
         "value": "变种"
+      },
+      "settings.acknowledgements.data": {
+        "value": "数据与影像"
+      },
+      "settings.acknowledgements.development": {
+        "value": "开发组件"
+      },
+      "settings.acknowledgements.introduction": {
+        "value": "LiveMoon 所用软件和数据的来源及许可声明。原始声明保留其原文。"
+      },
+      "settings.acknowledgements.software": {
+        "value": "软件与字体"
+      },
+      "settings.acknowledgements.source": {
+        "value": "来源与许可"
+      },
+      "settings.acknowledgements.source.clementine": {
+        "value": "Clementine UVVIS 反射率"
+      },
+      "settings.acknowledgements.source.composition": {
+        "value": "可选 FeO / TiO₂ 成分数据"
+      },
+      "settings.acknowledgements.source.constellations": {
+        "value": "星座连线 — d3-celestial"
+      },
+      "settings.acknowledgements.source.ephemeris": {
+        "value": "星历与参考数据"
+      },
+      "settings.acknowledgements.source.gaia": {
+        "value": "Gaia DR3 星表"
+      },
+      "settings.acknowledgements.source.geology": {
+        "value": "可选 USGS 月球统一地质图"
+      },
+      "settings.acknowledgements.source.global_moon": {
+        "value": "月球全貌影像与高程"
+      },
+      "settings.acknowledgements.source.hyg": {
+        "value": "HYG v3.8 星表"
+      },
+      "settings.acknowledgements.source.iau_robbins": {
+        "value": "月球地名与陨石坑目录"
+      },
+      "settings.acknowledgements.source.kaguya_tc": {
+        "value": "可选 Kaguya 地形相机影像"
+      },
+      "settings.acknowledgements.source.livemoon_carto": {
+        "value": "LiveMoon Carto 字体"
+      },
+      "settings.acknowledgements.source.lroc_nac": {
+        "value": "LROC NAC 影像与地形"
+      },
+      "settings.acknowledgements.source.lroc_wac": {
+        "value": "LROC WAC 影像"
+      },
+      "settings.acknowledgements.source.mission_flags": {
+        "value": "任务所属国家的国旗"
+      },
+      "settings.acknowledgements.source.omat": {
+        "value": "Kaguya 光学成熟度 — 开发评估"
+      },
+      "settings.acknowledgements.source.online_content": {
+        "value": "Wikipedia 与在线插图"
+      },
+      "settings.acknowledgements.source.photometry": {
+        "value": "月球测光"
+      },
+      "settings.acknowledgements.source.rust_standard_library": {
+        "value": "Rust 标准库 1.93.1"
+      },
+      "settings.acknowledgements.source.sldem": {
+        "value": "LOLA / SELENE 地形"
+      },
+      "settings.acknowledgements.source.solar_system": {
+        "value": "太阳系纹理与模型"
+      },
+      "settings.acknowledgements.summary": {
+        "value": "数据来源与软件许可"
+      },
+      "settings.acknowledgements.title": {
+        "value": "致谢"
+      },
+      "settings.acknowledgements.unavailable": {
+        "value": "无法加载致谢内容。"
       },
       "settings.action.cancel": {
         "value": "取消"
@@ -10243,7 +11026,7 @@
         "value": "区域特写照片，有覆盖范围。 需要WAC。"
       },
       "ui.atlas.layers.none": {
-        "value": "祷告时间"
+        "value": "无"
       },
       "ui.atlas.layers.opacity": {
         "value": "叠加不透明度"
@@ -10381,10 +11164,10 @@
         "value": "无辜"
       },
       "ui.atlas.measure.clear_hint": {
-        "value": "移除测量并停止绘图。"
+        "value": "移除所有顶点。轻点月球重新开始。"
       },
       "ui.atlas.measure.close_path": {
-        "value": "结束"
+        "value": "闭合区域"
       },
       "ui.atlas.measure.delete_vertex": {
         "value": "删除"
@@ -10450,22 +11233,22 @@
         "value": "死亡"
       },
       "ui.atlas.measure.end_path": {
-        "value": "死亡"
+        "value": "完成"
       },
       "ui.atlas.measure.hint_area": {
         "value": "绘制区域，然后至少点击三个点。 再次点击第一个点，或选择“关闭”以完成。"
       },
       "ui.atlas.measure.hint_distance": {
-        "value": "选择“画线”，然后点击月球上的点。 选择“结束”以完成路径。"
+        "value": "轻点月球开始测量。拖动旋转，双指捏合缩放。"
       },
       "ui.atlas.measure.hint_drawing_area": {
         "value": "点击月亮至少增加三个点。 再次点击第一个点，或选择“关闭”以完成。"
       },
       "ui.atlas.measure.hint_drawing_distance": {
-        "value": "点击月亮来增加积分。 选择“结束”以完成。 拖动頂點進行調整。"
+        "value": "轻点添加顶点。轻点起点闭合区域，或选择“完成”结束路径。"
       },
       "ui.atlas.measure.hint_finished": {
-        "value": "拖动四箭头手柄以移动测量值，或拖动顶点以调整其形状。 新开始另一次测量；清除它移除并停止绘制。"
+        "value": "拖动顶点调整形状，或拖动四向箭头手柄移动测量。“新建测量”可重新开始。"
       },
       "ui.atlas.measure.hint_first": {
         "value": "点击月球上的点来建造一条路径。"
@@ -10499,6 +11282,9 @@
       },
       "ui.atlas.measure.minimum": {
         "value": "最小值"
+      },
+      "ui.atlas.measure.new": {
+        "value": "新建测量"
       },
       "ui.atlas.measure.new.area": {
         "value": "新区域"
@@ -11970,11 +12756,8 @@
       "ui.libration.visualization": {
         "value": "可视化"
       },
-      "ui.lightlab.ao": {
-        "value": "AO强度"
-      },
-      "ui.lightlab.appearance": {
-        "value": "外表"
+      "ui.lightlab.allowArtificial": {
+        "value": "允许人工光照"
       },
       "ui.lightlab.area": {
         "value": "选定区域"
@@ -12000,17 +12783,20 @@
       "ui.lightlab.cameraValue": {
         "value": "查看经度%.1f°，纬度%.1f°，距离%.0f公里"
       },
-      "ui.lightlab.closestMiss": {
-        "value": "在容忍范围内不匹配。 最接近的方法："
-      },
       "ui.lightlab.copyAngles": {
         "value": "以自由形式使用这些角度"
       },
       "ui.lightlab.dateMode": {
         "value": "日期和时间"
       },
+      "ui.lightlab.dateUnavailable": {
+        "value": "日期查找失败"
+      },
       "ui.lightlab.display": {
         "value": "显示"
+      },
+      "ui.lightlab.earlier": {
+        "value": "更早"
       },
       "ui.lightlab.earthshine": {
         "value": "地球光 · 提高可见度"
@@ -12020,9 +12806,6 @@
       },
       "ui.lightlab.elevation": {
         "value": "太阳高度"
-      },
-      "ui.lightlab.end": {
-        "value": "结束UTC"
       },
       "ui.lightlab.error.date": {
         "value": "过时的照明目前不可用。 支持的UTC间隔：%@。 使用全局时钟选择受支持的时间。"
@@ -12036,23 +12819,8 @@
       "ui.lightlab.exposure": {
         "value": "曝光"
       },
-      "ui.lightlab.features": {
-        "value": "功能查找器"
-      },
-      "ui.lightlab.featuresHint": {
-        "value": "旋转工作室照明以定位地形特征。这种地图视图与阳光和时钟无关。"
-      },
-      "ui.lightlab.featuresSource": {
-        "value": "高度衍生的法向线、8个方向的20公里远平线AO和4公里和12公里处的曲率线索。AO是一种具有增强对比度的天空访问近似值。采样受显示的地形网格的限制；区域边缘的远平线覆盖率被截断。没有添加图像或垂直夸张。"
-      },
-      "ui.lightlab.findDates": {
-        "value": "找到照明角度的日期"
-      },
       "ui.lightlab.fixedArea": {
         "value": "修复了384 × 384公里范围。轻点地球仪以放置框架，然后检查该区域。"
-      },
-      "ui.lightlab.freeHint": {
-        "value": "独立照明场景。这些角度可能没有真正的日期对应物。"
       },
       "ui.lightlab.freeMode": {
         "value": "自由形式"
@@ -12072,14 +12840,26 @@
       "ui.lightlab.height": {
         "value": "地面高度"
       },
+      "ui.lightlab.imageTime": {
+        "value": "图像时刻"
+      },
       "ui.lightlab.inspectArea": {
         "value": "检查选定区域"
+      },
+      "ui.lightlab.later": {
+        "value": "更晚"
       },
       "ui.lightlab.latitude": {
         "value": "纬度N"
       },
       "ui.lightlab.lighting": {
         "value": "灯光艺术"
+      },
+      "ui.lightlab.lightingInfo": {
+        "value": "关于光照"
+      },
+      "ui.lightlab.lightingInfo.message": {
+        "value": "自然光照遵循月球上真实的太阳轨迹。开启人工光照可自由选择太阳位置，包括自然界不可能出现的光照。"
       },
       "ui.lightlab.limits": {
         "value": "阳光直射和地形阴影。 仅相对亮度：实时渲染器中没有校准的反忴、拟合的Hapke模型或相互反射。 Dated-globe Earthshine使用简化的地球和显示增强。 Eclipse显示屏重复使用应用程序的近似大气模型；它不是校准的光传输。 有限太阳盘有十个能见度。 日期搜索细化了采样的最近方法；它没有建立地球的可观测性。"
@@ -12089,6 +12869,12 @@
       },
       "ui.lightlab.loadingDetail": {
         "value": "加载更精细的地形..."
+      },
+      "ui.lightlab.loadingLighting": {
+        "value": "正在加载光照…"
+      },
+      "ui.lightlab.loadingSunPath": {
+        "value": "正在加载真实太阳轨迹…"
       },
       "ui.lightlab.localGeometry": {
         "value": "选定区域：以选定坐标为中心的固定384公里足迹。 源分辨率如上所示。 真正的浮雕和月球曲率。 琥珀色的不确定性标志着离开作物的清晰光线。"
@@ -12102,14 +12888,23 @@
       "ui.lightlab.lookAtPoint": {
         "value": "查看选定的点"
       },
+      "ui.lightlab.manualLight": {
+        "value": "手动光照"
+      },
       "ui.lightlab.markings": {
         "value": "表面标记"
       },
-      "ui.lightlab.matches": {
-        "value": "在容忍范围内最接近的方法。 轻点以加载全局时钟。"
+      "ui.lightlab.matchingDate": {
+        "value": "正在查找日期…"
       },
-      "ui.lightlab.noEarthFilter": {
-        "value": "相机是免费的。结果不会过滤地球上的可见性。"
+      "ui.lightlab.nextDate": {
+        "value": "下一次匹配"
+      },
+      "ui.lightlab.nextDateInfo": {
+        "value": "从当前实际时间起查找误差在 0.25° 内的匹配。范围限于可用星历日期；不检查从地球的可见性。"
+      },
+      "ui.lightlab.noFutureMatch": {
+        "value": "可用日期内无匹配"
       },
       "ui.lightlab.oblique": {
         "value": "斜肌"
@@ -12126,6 +12921,12 @@
       "ui.lightlab.pathTracing": {
         "value": "路径追踪"
       },
+      "ui.lightlab.previewLighting": {
+        "value": "预览此光照"
+      },
+      "ui.lightlab.previewMode": {
+        "value": "预览"
+      },
       "ui.lightlab.reflected": {
         "value": "反射光"
       },
@@ -12138,23 +12939,17 @@
       "ui.lightlab.scene": {
         "value": "地带"
       },
-      "ui.lightlab.search": {
-        "value": "找到最近的日期"
+      "ui.lightlab.scrubHint": {
+        "value": "在地形下方向更早或更晚拖动。短距离拖动可微调，长距离拖动可跨越多天。"
       },
-      "ui.lightlab.searchCopyAngles": {
-        "value": "使用日期/时间照明角度"
-      },
-      "ui.lightlab.searchHint": {
-        "value": "使用球面角误差，在选定的表面点搜索如下所示的主动照明角度。 最多五年；UTC。"
+      "ui.lightlab.scrubInfo": {
+        "value": "拖动条会更改预览日期。太阳高度、方位和月食光照均使用同一时刻。松开可保持光照。“使用此日期”会更新应用时钟。手动光照允许独立调整太阳角度。"
       },
       "ui.lightlab.selectHint": {
         "value": "点击地球仪或输入坐标。 挑选使用参考球；误差在月缘附近增长。"
       },
       "ui.lightlab.shadows": {
         "value": "地形投下阴影"
-      },
-      "ui.lightlab.sharedAppearance": {
-        "value": "右侧控件也适用于这里。 均匀的光线覆盖了阳光，以显示表面细节。 日食显示将地球放在全球日期和时间。"
       },
       "ui.lightlab.sharedClock": {
         "value": "使用上面的全球时钟。UTC是月球上阳光接收时间。"
@@ -12168,20 +12963,11 @@
       "ui.lightlab.sources": {
         "value": "数据和模型限制"
       },
-      "ui.lightlab.start": {
-        "value": "开始UTC"
-      },
-      "ui.lightlab.studioAzimuth": {
-        "value": "工作室光方位角"
-      },
-      "ui.lightlab.sunlight": {
-        "value": "阳光"
+      "ui.lightlab.sunBelowHorizon": {
+        "value": "太阳位于参考地平线以下"
       },
       "ui.lightlab.surfacePoint": {
         "value": "選定的表面点"
-      },
-      "ui.lightlab.terrainBlend": {
-        "value": "地形混合"
       },
       "ui.lightlab.terrainMeshDEM": {
         "value": "现有月缘DEM·%.0f米网格间距。真实的浮雕和曲率。"
@@ -12189,8 +12975,11 @@
       "ui.lightlab.title": {
         "value": "光照实验室"
       },
-      "ui.lightlab.tolerance": {
-        "value": "宽容"
+      "ui.lightlab.updatingDate": {
+        "value": "正在更新…"
+      },
+      "ui.lightlab.useDate": {
+        "value": "使用此日期"
       },
       "ui.lightlab.viewportHint": {
         "value": "月球地形照明。 拖动到轨道，捏合到缩放，移动两根手指以平移，扭动以滚动，双击以重置。 轻点地球仪以选择一个点。"
@@ -13024,7 +13813,7 @@
         "value": "此类别中未保存设备。"
       },
       "ui.observe.equipment.none_saved_selection": {
-        "value": "祷告时间"
+        "value": "无"
       },
       "ui.observe.equipment.reducer": {
         "value": "减径管"
@@ -13068,8 +13857,17 @@
       "ui.observe.eyepiece.catalog.title": {
         "value": "目镜目录"
       },
+      "ui.observe.field.drag_help": {
+        "value": "拖动视场，将其定位到月面上。"
+      },
       "ui.observe.fov.blackout": {
         "value": "FOV外停电"
+      },
+      "ui.observe.image.camera_help": {
+        "value": "在“管理”中更换相机。"
+      },
+      "ui.observe.image.field": {
+        "value": "相机视场"
       },
       "ui.observe.image.fov_help": {
         "value": "拖动相机框架以放置它。 轻点“月亮”以更改目标；使用“选择目标”在 Atlas 中搜索。"
@@ -13672,7 +14470,7 @@
         "value": "添加图像"
       },
       "ui.observe.manage": {
-        "value": "完成"
+        "value": "管理"
       },
       "ui.observe.manage.accessory": {
         "value": "光学配件"
@@ -13705,7 +14503,7 @@
         "value": "使用“管理”来组装和保存配置。"
       },
       "ui.observe.manage.create_rig": {
-        "value": "创建钻機"
+        "value": "创建设备组合"
       },
       "ui.observe.manage.delete": {
         "value": "删除"
@@ -13732,7 +14530,7 @@
         "value": "空的"
       },
       "ui.observe.manage.load_rig": {
-        "value": "供电量"
+        "value": "加载"
       },
       "ui.observe.manage.missing_equipment": {
         "value": "一些设备不再出现在“我的设备”中。"
@@ -13771,7 +14569,7 @@
         "value": "已保存的配置"
       },
       "ui.observe.manage.saved_rigs": {
-        "value": "保存的成像设备"
+        "value": "已保存的摄影设备组合"
       },
       "ui.observe.manage.scope_short": {
         "value": "瞄准镜/镜头"
@@ -13808,6 +14606,75 @@
       },
       "ui.observe.mode.visual": {
         "value": "视觉的"
+      },
+      "ui.observe.rig.current_setup": {
+        "value": "当前设备配置"
+      },
+      "ui.observe.rig.default_image": {
+        "value": "摄影设备组合"
+      },
+      "ui.observe.rig.default_visual": {
+        "value": "目视观测设备组合"
+      },
+      "ui.observe.rig.name": {
+        "value": "设备组合名称"
+      },
+      "ui.observe.rig.rename": {
+        "value": "重命名设备组合"
+      },
+      "ui.observe.rig.save_name": {
+        "value": "保存名称"
+      },
+      "ui.observe.setup.accessory_help": {
+        "value": "如果使用巴洛增倍镜或减焦镜，请选择相应设备；否则选择“无”继续。"
+      },
+      "ui.observe.setup.add_accessory": {
+        "value": "添加配件"
+      },
+      "ui.observe.setup.add_stage": {
+        "value": "添加设备"
+      },
+      "ui.observe.setup.after_save": {
+        "value": "设备组合将保存在“配置”中。使用“管理”切换设备组合或修改配置。"
+      },
+      "ui.observe.setup.camera_help": {
+        "value": "添加并选择您将用于成像的相机。"
+      },
+      "ui.observe.setup.configurations_help": {
+        "value": "选择、编辑或删除已保存的设备组合。"
+      },
+      "ui.observe.setup.eyepiece_help": {
+        "value": "添加并选择用于目视观测的目镜。"
+      },
+      "ui.observe.setup.library_help": {
+        "value": "保存您拥有的望远镜、镜头、目镜、相机和配件。"
+      },
+      "ui.observe.setup.next": {
+        "value": "继续"
+      },
+      "ui.observe.setup.replay": {
+        "value": "设置指南"
+      },
+      "ui.observe.setup.replay_hint": {
+        "value": "重新开始设备设置指南。已保存的设备和设备组合会保留。"
+      },
+      "ui.observe.setup.rig_help": {
+        "value": "将“我的设备”中的器材组合为目视观测或摄影设备组合。"
+      },
+      "ui.observe.setup.rig_stage": {
+        "value": "创建设备组合"
+      },
+      "ui.observe.setup.start": {
+        "value": "设置我的设备"
+      },
+      "ui.observe.setup.step": {
+        "value": "第 %1$lld 步，共 %2$lld 步"
+      },
+      "ui.observe.setup.telescope_help": {
+        "value": "添加望远镜或镜头，然后在下方选择。可搜索目录或输入规格。"
+      },
+      "ui.observe.setup.title": {
+        "value": "设置您的设备"
       },
       "ui.observe.visual.add_eyepiece_help": {
         "value": "在“管理”中添加目镜"
@@ -13885,7 +14752,7 @@
         "value": "动态渲染·30 fps"
       },
       "ui.terrain.dynamic30Hint": {
-        "value": "对于HDR和Light Lab阳光区域视图。在运动期间使用预览照明和自适应分辨率，然后当场景停止时恢复完整细节。地形数据和全质量导出保持不变。"
+        "value": "适用于 HDR 和光照实验室的日照视图。移动过程中使用预览光照和自适应分辨率，场景停止后恢复完整细节。地形数据和全画质导出保持不变。"
       },
       "ui.terrain.refiningSurface": {
         "value": "精炼表面..."
@@ -14249,6 +15116,12 @@
       },
       "≥ 0.35": {
         "value": "≥ 0.35"
+      },
+      "ui.lightlab.responsiveRendering": {
+        "value": "更快稳定画面"
+      },
+      "ui.lightlab.responsiveRenderingHint": {
+        "value": "近似计算柔和阴影的边缘，以在完整图像分辨率下更快稳定画面。关闭后可获得完整阴影质量。保存的图像和光照诊断始终使用完整质量。"
       }
     },
     "Viewport": {
@@ -14282,7 +15155,7 @@
         "value": "MoonIOSTest"
       },
       "NSCameraUsageDescription": {
-        "value": "AR 月球指引使用摄像头，在周围环境画面上显示月球的预测方向。不会录制任何图像。"
+        "value": "使用相机为观测日志拍照，并在 AR 导览中显示月球的预测方向。"
       },
       "NSLocationWhenInUseUsageDescription": {
         "value": "你的位置用于准确呈现月球的光照和朝向。"

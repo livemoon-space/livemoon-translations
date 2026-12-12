@@ -314,6 +314,30 @@
         },
         "translate": false
       },
+      "%@ after sunrise": {
+        "source": {
+          "value": "%@ after sunrise"
+        },
+        "translate": true
+      },
+      "%@ after sunset": {
+        "source": {
+          "value": "%@ after sunset"
+        },
+        "translate": true
+      },
+      "%@ before sunrise": {
+        "source": {
+          "value": "%@ before sunrise"
+        },
+        "translate": true
+      },
+      "%@ before sunset": {
+        "source": {
+          "value": "%@ before sunset"
+        },
+        "translate": true
+      },
       "%@ below": {
         "source": {
           "value": "%@ below"
@@ -14682,6 +14706,12 @@
         },
         "translate": true
       },
+      "Toronto (example)": {
+        "source": {
+          "value": "Toronto (example)"
+        },
+        "translate": true
+      },
       "Toronto, ON": {
         "source": {
           "value": "Toronto, ON"
@@ -14791,6 +14821,12 @@
       "Triton": {
         "source": {
           "value": "Triton"
+        },
+        "translate": true
+      },
+      "True bearing %@ degrees, %@": {
+        "source": {
+          "value": "True bearing %@ degrees, %@"
         },
         "translate": true
       },
@@ -16609,6 +16645,1396 @@
         },
         "translate": true
       },
+      "logbook.action.new": {
+        "source": {
+          "value": "New"
+        },
+        "translate": true,
+        "comment": "Short labelled button for creating an observation in the compact log list toolbar."
+      },
+      "logbook.action.select": {
+        "source": {
+          "value": "Select"
+        },
+        "translate": true,
+        "comment": "Short labelled button for selecting observations in the compact log list toolbar."
+      },
+      "logbook.add_target": {
+        "source": {
+          "value": "Add target to this session"
+        },
+        "translate": true
+      },
+      "logbook.add_target_heading": {
+        "source": {
+          "value": "Add a target"
+        },
+        "translate": true
+      },
+      "logbook.add_view": {
+        "source": {
+          "value": "Add this view"
+        },
+        "translate": true
+      },
+      "logbook.added_to_page": {
+        "source": {
+          "value": "Added to page"
+        },
+        "translate": true
+      },
+      "logbook.autosave.help": {
+        "source": {
+          "value": "Changes are saved automatically."
+        },
+        "translate": true,
+        "comment": "Observe log entry list autosave explanation."
+      },
+      "logbook.camera.access_message": {
+        "source": {
+          "value": "Enable camera access for LiveMoon in Settings to take photos directly into your logbook."
+        },
+        "translate": true
+      },
+      "logbook.camera.access_title": {
+        "source": {
+          "value": "Allow camera access"
+        },
+        "translate": true
+      },
+      "logbook.camera.take_photo": {
+        "source": {
+          "value": "Take Photo"
+        },
+        "translate": true
+      },
+      "logbook.camera.unavailable": {
+        "source": {
+          "value": "A camera is not available on this device. You can add photos from your photo library."
+        },
+        "translate": true
+      },
+      "logbook.camera_photo": {
+        "source": {
+          "value": "Camera photo"
+        },
+        "translate": true
+      },
+      "logbook.capture.area": {
+        "source": {
+          "value": "Capture area"
+        },
+        "translate": true
+      },
+      "logbook.capture.back": {
+        "source": {
+          "value": "Back to logbook"
+        },
+        "translate": true,
+        "comment": "Observing logbook live viewport capture controls."
+      },
+      "logbook.capture.disc": {
+        "source": {
+          "value": "Lunar disc only"
+        },
+        "translate": true
+      },
+      "logbook.capture.disc_help": {
+        "source": {
+          "value": "Lunar Disc captures the Moon only. FOV, labels and sky overlays are excluded."
+        },
+        "translate": true,
+        "comment": "Explains the exclusions while importing a lunar disc into the logbook."
+      },
+      "logbook.capture.frame_action": {
+        "source": {
+          "value": "Frame & capture"
+        },
+        "translate": true,
+        "comment": "Observing logbook live viewport capture controls."
+      },
+      "logbook.capture.frame_help": {
+        "source": {
+          "value": "Adjust the live viewport and clock, then add the selected view."
+        },
+        "translate": true,
+        "comment": "Observing logbook live viewport capture controls."
+      },
+      "logbook.capture.frame_title": {
+        "source": {
+          "value": "Frame your view"
+        },
+        "translate": true,
+        "comment": "Observing logbook live viewport capture controls."
+      },
+      "logbook.capture.open_stage": {
+        "source": {
+          "value": "Preview & capture"
+        },
+        "translate": true
+      },
+      "logbook.capture.preview": {
+        "source": {
+          "value": "View ready to capture"
+        },
+        "translate": true
+      },
+      "logbook.capture.return": {
+        "source": {
+          "value": "Write & draw"
+        },
+        "translate": true
+      },
+      "logbook.capture.stage": {
+        "source": {
+          "value": "Prepare a capture"
+        },
+        "translate": true
+      },
+      "logbook.capture.stage_help": {
+        "source": {
+          "value": "The whole Moon is centred in this frame. Enabled labels and viewport overlays are included. Adjust the clock above, then add this view to the selected plate."
+        },
+        "translate": true
+      },
+      "logbook.capture.timestamp": {
+        "source": {
+          "value": "Capture time: %@"
+        },
+        "translate": true
+      },
+      "logbook.capture.viewport": {
+        "source": {
+          "value": "Viewport"
+        },
+        "translate": true
+      },
+      "logbook.capture_into": {
+        "source": {
+          "value": "Capture into logbook"
+        },
+        "translate": true
+      },
+      "logbook.catalogue": {
+        "source": {
+          "value": "Target catalogue"
+        },
+        "translate": true
+      },
+      "logbook.catalogue_id": {
+        "source": {
+          "value": "Catalogue identifier"
+        },
+        "translate": true
+      },
+      "logbook.choose_session": {
+        "source": {
+          "value": "Choose session"
+        },
+        "translate": true
+      },
+      "logbook.cloud_percent": {
+        "source": {
+          "value": "Cloud cover"
+        },
+        "translate": true
+      },
+      "logbook.coordinates": {
+        "source": {
+          "value": "%@°%@, %@°%@"
+        },
+        "translate": false
+      },
+      "logbook.corrected_sky_quality": {
+        "source": {
+          "value": "Observer-corrected sky quality"
+        },
+        "translate": true
+      },
+      "logbook.corrected_values": {
+        "source": {
+          "value": "Observer edits are saved with this entry. Original automatic values are retained in the editable archive."
+        },
+        "translate": true
+      },
+      "logbook.dark_mode": {
+        "source": {
+          "value": "Dark logbook"
+        },
+        "translate": true,
+        "comment": "Saved dark appearance for the observing logbook, independent of the app's red night theme."
+      },
+      "logbook.delete.action": {
+        "source": {
+          "value": "Delete"
+        },
+        "translate": true,
+        "comment": "Destructive action for deleting one or more observing logbook entries."
+      },
+      "logbook.delete.confirm": {
+        "source": {
+          "value": "Delete observations?"
+        },
+        "translate": true,
+        "comment": "Observing logbook entry management and page navigation."
+      },
+      "logbook.delete.many_message": {
+        "source": {
+          "value": "Delete %ld observations, including their captures, drawings and drafts in this window? This cannot be undone."
+        },
+        "translate": true,
+        "comment": "Observing logbook entry management and page navigation."
+      },
+      "logbook.delete.one_message": {
+        "source": {
+          "value": "Delete “%@”, including its captures, drawings and drafts in this window? This cannot be undone."
+        },
+        "translate": true,
+        "comment": "Observing logbook entry management and page navigation."
+      },
+      "logbook.delete.selected": {
+        "source": {
+          "value": "Delete selected observations"
+        },
+        "translate": true,
+        "comment": "Observing logbook entry management and page navigation."
+      },
+      "logbook.delete_observation": {
+        "source": {
+          "value": "Delete observation"
+        },
+        "translate": true
+      },
+      "logbook.deselect_all": {
+        "source": {
+          "value": "Deselect All"
+        },
+        "translate": true,
+        "comment": "Observing logbook entry management and page navigation."
+      },
+      "logbook.details": {
+        "source": {
+          "value": "Entry details"
+        },
+        "translate": true
+      },
+      "logbook.dew_point": {
+        "source": {
+          "value": "Dew point"
+        },
+        "translate": true
+      },
+      "logbook.direction.east": {
+        "source": {
+          "value": "E"
+        },
+        "translate": true
+      },
+      "logbook.direction.north": {
+        "source": {
+          "value": "N"
+        },
+        "translate": true
+      },
+      "logbook.direction.south": {
+        "source": {
+          "value": "S"
+        },
+        "translate": true
+      },
+      "logbook.direction.west": {
+        "source": {
+          "value": "W"
+        },
+        "translate": true
+      },
+      "logbook.done_editing": {
+        "source": {
+          "value": "Done editing"
+        },
+        "translate": true,
+        "comment": "Ends editing of the structured observation details; changes autosave."
+      },
+      "logbook.done_selecting": {
+        "source": {
+          "value": "Done"
+        },
+        "translate": true
+      },
+      "logbook.done_writing": {
+        "source": {
+          "value": "Done writing"
+        },
+        "translate": true
+      },
+      "logbook.edit_conditions": {
+        "source": {
+          "value": "Edit observing conditions"
+        },
+        "translate": true
+      },
+      "logbook.edit_details": {
+        "source": {
+          "value": "Edit details"
+        },
+        "translate": true
+      },
+      "logbook.edit_equipment": {
+        "source": {
+          "value": "Edit equipment and optics"
+        },
+        "translate": true
+      },
+      "logbook.edit_equipment_help": {
+        "source": {
+          "value": "Edit values for this entry. Your equipment library is unchanged."
+        },
+        "translate": true
+      },
+      "logbook.editing_details": {
+        "source": {
+          "value": "Editing observation details"
+        },
+        "translate": true,
+        "comment": "Visible mode indicator above editable logbook metadata."
+      },
+      "logbook.end": {
+        "source": {
+          "value": "End time"
+        },
+        "translate": true
+      },
+      "logbook.entries": {
+        "source": {
+          "value": "Observations"
+        },
+        "translate": true,
+        "comment": "Observing logbook entry management and page navigation."
+      },
+      "logbook.entry_details": {
+        "source": {
+          "value": "Edit entry details"
+        },
+        "translate": true
+      },
+      "logbook.entry_position": {
+        "source": {
+          "value": "Entry %ld of %ld"
+        },
+        "translate": true,
+        "comment": "Observing logbook entry management and page navigation."
+      },
+      "logbook.entry_title": {
+        "source": {
+          "value": "Entry title"
+        },
+        "translate": true
+      },
+      "logbook.export.notes": {
+        "source": {
+          "value": "Observation notes & details"
+        },
+        "translate": true,
+        "comment": "Section heading for the narrative on the first printed observation folio page."
+      },
+      "logbook.export.recorded_epoch": {
+        "source": {
+          "value": "Recorded time (UTC)"
+        },
+        "translate": true,
+        "comment": "The full precision saved observation epoch in the PDF detailed record."
+      },
+      "logbook.export_archive": {
+        "source": {
+          "value": "Export editable archive"
+        },
+        "translate": true
+      },
+      "logbook.export_pdf": {
+        "source": {
+          "value": "Export PDF"
+        },
+        "translate": true
+      },
+      "logbook.export_session": {
+        "source": {
+          "value": "Export this session"
+        },
+        "translate": true
+      },
+      "logbook.export_share": {
+        "source": {
+          "value": "Export, print or share"
+        },
+        "translate": true
+      },
+      "logbook.field_appearance": {
+        "source": {
+          "value": "Dark paper for field use"
+        },
+        "translate": true
+      },
+      "logbook.fov_height": {
+        "source": {
+          "value": "Vertical field (°)"
+        },
+        "translate": true
+      },
+      "logbook.fov_width": {
+        "source": {
+          "value": "Horizontal field (°)"
+        },
+        "translate": true
+      },
+      "logbook.generated.add": {
+        "source": {
+          "value": "Add automatic views"
+        },
+        "translate": true
+      },
+      "logbook.generated.below_horizon": {
+        "source": {
+          "value": "Below the horizon · detail inset"
+        },
+        "translate": true
+      },
+      "logbook.generated.choose_site": {
+        "source": {
+          "value": "Choose an observing site in Edit details to prepare the sky views."
+        },
+        "translate": true
+      },
+      "logbook.generated.constellations": {
+        "source": {
+          "value": "Constellation lines"
+        },
+        "translate": true
+      },
+      "logbook.generated.custom_view": {
+        "source": {
+          "value": "Add custom view"
+        },
+        "translate": true
+      },
+      "logbook.generated.disc_fov_help": {
+        "source": {
+          "value": "The recorded FOV is outlined on this disc. Frame & capture adds a clean lunar-disc image."
+        },
+        "translate": true
+      },
+      "logbook.generated.error": {
+        "source": {
+          "value": "The sky views could not be prepared. Please try again."
+        },
+        "translate": true
+      },
+      "logbook.generated.field_caption": {
+        "source": {
+          "value": "100° × 73.4° · Illustrative horizon"
+        },
+        "translate": true
+      },
+      "logbook.generated.fov_original_help": {
+        "source": {
+          "value": "The outline is part of this original capture. New FOV captures let you switch it on or off."
+        },
+        "translate": true,
+        "comment": "Older immutable FOV captures have no clean alternate; explain why their outline toggle is disabled."
+      },
+      "logbook.generated.fov_outline": {
+        "source": {
+          "value": "FOV outline"
+        },
+        "translate": true,
+        "comment": "Toggle the field border and crosshair on the observing logbook's FOV plate only."
+      },
+      "logbook.generated.illumination": {
+        "source": {
+          "value": "%.1f%% lit · detail inset"
+        },
+        "translate": true
+      },
+      "logbook.generated.labels": {
+        "source": {
+          "value": "Labels"
+        },
+        "translate": true
+      },
+      "logbook.generated.lines_short": {
+        "source": {
+          "value": "Lines"
+        },
+        "translate": true
+      },
+      "logbook.generated.loading": {
+        "source": {
+          "value": "Preparing sky views…"
+        },
+        "translate": true
+      },
+      "logbook.generated.moon_inset": {
+        "source": {
+          "value": "Magnified Moon"
+        },
+        "translate": true
+      },
+      "logbook.generated.refresh": {
+        "source": {
+          "value": "Refresh automatic views"
+        },
+        "translate": true
+      },
+      "logbook.generated.stale": {
+        "source": {
+          "value": "The entry’s time or location has changed. Refresh the automatic views when ready."
+        },
+        "translate": true
+      },
+      "logbook.header.automatic": {
+        "source": {
+          "value": "AUTO-POPULATED"
+        },
+        "translate": true
+      },
+      "logbook.header.edited": {
+        "source": {
+          "value": "EDITED"
+        },
+        "translate": true
+      },
+      "logbook.header.optical_train": {
+        "source": {
+          "value": "Optical train"
+        },
+        "translate": true
+      },
+      "logbook.header.position_air": {
+        "source": {
+          "value": "Position & air"
+        },
+        "translate": true
+      },
+      "logbook.header.reference": {
+        "source": {
+          "value": "Entry %@"
+        },
+        "translate": true
+      },
+      "logbook.header.sky_conditions": {
+        "source": {
+          "value": "Sky conditions"
+        },
+        "translate": true
+      },
+      "logbook.header.title": {
+        "source": {
+          "value": "LUNAR OBSERVATION LOG"
+        },
+        "translate": true
+      },
+      "logbook.humidity": {
+        "source": {
+          "value": "Humidity"
+        },
+        "translate": true
+      },
+      "logbook.index": {
+        "source": {
+          "value": "Logbook index"
+        },
+        "translate": true
+      },
+      "logbook.invalid_end": {
+        "source": {
+          "value": "End time must be after the observation start."
+        },
+        "translate": true
+      },
+      "logbook.invalid_record": {
+        "source": {
+          "value": "Check the entry times, weather, equipment and lunar values before saving."
+        },
+        "translate": true
+      },
+      "logbook.invalid_weather": {
+        "source": {
+          "value": "Check weather measurements: percentages must be 0–100 and wind speed cannot be negative."
+        },
+        "translate": true
+      },
+      "logbook.libration_latitude": {
+        "source": {
+          "value": "Libration latitude (°)"
+        },
+        "translate": true
+      },
+      "logbook.libration_longitude": {
+        "source": {
+          "value": "Libration longitude (°)"
+        },
+        "translate": true
+      },
+      "logbook.mark_image": {
+        "source": {
+          "value": "Mark up image"
+        },
+        "translate": true
+      },
+      "logbook.mark_image_help": {
+        "source": {
+          "value": "Draw on the image. These marks stay attached when you move or resize it on the page."
+        },
+        "translate": true
+      },
+      "logbook.measured_weather": {
+        "source": {
+          "value": "Observer measurements and corrections"
+        },
+        "translate": true
+      },
+      "logbook.method": {
+        "source": {
+          "value": "Observing method"
+        },
+        "translate": true
+      },
+      "logbook.method.binoculars": {
+        "source": {
+          "value": "Binoculars"
+        },
+        "translate": true
+      },
+      "logbook.method.imaging": {
+        "source": {
+          "value": "Imaging"
+        },
+        "translate": true
+      },
+      "logbook.method.telescope": {
+        "source": {
+          "value": "Telescope"
+        },
+        "translate": true
+      },
+      "logbook.method.unaidedEye": {
+        "source": {
+          "value": "Unaided eye"
+        },
+        "translate": true
+      },
+      "logbook.model_run": {
+        "source": {
+          "value": "Sky quality model run"
+        },
+        "translate": true
+      },
+      "logbook.moon_options": {
+        "source": {
+          "value": "Moon capture"
+        },
+        "translate": true
+      },
+      "logbook.mounted.freehand": {
+        "source": {
+          "value": "Freehand drawing"
+        },
+        "translate": true
+      },
+      "logbook.mounted.help": {
+        "source": {
+          "value": "Select a view to annotate, or open the blank sketch for freehand drawing."
+        },
+        "translate": true
+      },
+      "logbook.mounted_views": {
+        "source": {
+          "value": "Mounted views & photographs"
+        },
+        "translate": true
+      },
+      "logbook.new_session": {
+        "source": {
+          "value": "Start a new session"
+        },
+        "translate": true
+      },
+      "logbook.next_entry": {
+        "source": {
+          "value": "Next entry"
+        },
+        "translate": true,
+        "comment": "Observing logbook entry management and page navigation."
+      },
+      "logbook.next_target": {
+        "source": {
+          "value": "Next target in this session"
+        },
+        "translate": true
+      },
+      "logbook.none": {
+        "source": {
+          "value": "None"
+        },
+        "translate": true
+      },
+      "logbook.object.down": {
+        "source": {
+          "value": "Move down"
+        },
+        "translate": true
+      },
+      "logbook.object.larger": {
+        "source": {
+          "value": "Make larger"
+        },
+        "translate": true
+      },
+      "logbook.object.left": {
+        "source": {
+          "value": "Move left"
+        },
+        "translate": true
+      },
+      "logbook.object.right": {
+        "source": {
+          "value": "Move right"
+        },
+        "translate": true
+      },
+      "logbook.object.smaller": {
+        "source": {
+          "value": "Make smaller"
+        },
+        "translate": true
+      },
+      "logbook.object.up": {
+        "source": {
+          "value": "Move up"
+        },
+        "translate": true
+      },
+      "logbook.objective": {
+        "source": {
+          "value": "Observing objective (optional)"
+        },
+        "translate": true
+      },
+      "logbook.observation_details": {
+        "source": {
+          "value": "Target, date and site"
+        },
+        "translate": true
+      },
+      "logbook.observer": {
+        "source": {
+          "value": "Observer"
+        },
+        "translate": true
+      },
+      "logbook.observer_estimate": {
+        "source": {
+          "value": "Observer estimate"
+        },
+        "translate": true
+      },
+      "logbook.open": {
+        "source": {
+          "value": "Open logbook"
+        },
+        "translate": true
+      },
+      "logbook.overview.age": {
+        "source": {
+          "value": "Age %@ days"
+        },
+        "translate": true
+      },
+      "logbook.overview.age_label": {
+        "source": {
+          "value": "Lunar age (days)"
+        },
+        "translate": true
+      },
+      "logbook.overview.age_short": {
+        "source": {
+          "value": "Age %@d"
+        },
+        "translate": true
+      },
+      "logbook.overview.colongitude": {
+        "source": {
+          "value": "Colongitude %@°"
+        },
+        "translate": true
+      },
+      "logbook.overview.colongitude_short": {
+        "source": {
+          "value": "Colong %@°"
+        },
+        "translate": true
+      },
+      "logbook.overview.libration": {
+        "source": {
+          "value": "%@°%@"
+        },
+        "translate": false
+      },
+      "logbook.page.free_text": {
+        "source": {
+          "value": "Text on page"
+        },
+        "translate": true
+      },
+      "logbook.page.images": {
+        "source": {
+          "value": "Images & sketches"
+        },
+        "translate": true
+      },
+      "logbook.page.notes": {
+        "source": {
+          "value": "Observation notes & details"
+        },
+        "translate": true
+      },
+      "logbook.page.observation": {
+        "source": {
+          "value": "Observing log"
+        },
+        "translate": true
+      },
+      "logbook.page.sketch": {
+        "source": {
+          "value": "Sketch page"
+        },
+        "translate": true
+      },
+      "logbook.page.sketch_hint": {
+        "source": {
+          "value": "Draw here or mark an image"
+        },
+        "translate": true
+      },
+      "logbook.page_tools": {
+        "source": {
+          "value": "Page tools"
+        },
+        "translate": true
+      },
+      "logbook.paper.a4": {
+        "source": {
+          "value": "A4"
+        },
+        "translate": true
+      },
+      "logbook.paper.letter": {
+        "source": {
+          "value": "US Letter"
+        },
+        "translate": true
+      },
+      "logbook.paper_size": {
+        "source": {
+          "value": "Paper size"
+        },
+        "translate": true
+      },
+      "logbook.plate.blank": {
+        "source": {
+          "value": "Blank sketch"
+        },
+        "translate": true
+      },
+      "logbook.plate.custom": {
+        "source": {
+          "value": "Custom View"
+        },
+        "translate": true
+      },
+      "logbook.plate.disc": {
+        "source": {
+          "value": "Lunar Disc"
+        },
+        "translate": true
+      },
+      "logbook.plate.empty": {
+        "source": {
+          "value": "Empty"
+        },
+        "translate": true
+      },
+      "logbook.plate.fov": {
+        "source": {
+          "value": "FOV"
+        },
+        "translate": false
+      },
+      "logbook.plate.hint": {
+        "source": {
+          "value": "Fill with a capture or photo, or draw in the circle"
+        },
+        "translate": true
+      },
+      "logbook.plate.open_sketch": {
+        "source": {
+          "value": "Open sketch"
+        },
+        "translate": true,
+        "comment": "Opens the existing sketch plate without changing its contents or drawing mode."
+      },
+      "logbook.plate.populated": {
+        "source": {
+          "value": "Populated"
+        },
+        "translate": true
+      },
+      "logbook.plate.sketch": {
+        "source": {
+          "value": "Sketch"
+        },
+        "translate": true
+      },
+      "logbook.plate.styles": {
+        "source": {
+          "value": "View style"
+        },
+        "translate": true
+      },
+      "logbook.plate.wide": {
+        "source": {
+          "value": "Wide View"
+        },
+        "translate": true
+      },
+      "logbook.plates": {
+        "source": {
+          "value": "Plates"
+        },
+        "translate": true
+      },
+      "logbook.position_summary": {
+        "source": {
+          "value": "Alt %@° · Az %@°"
+        },
+        "translate": true
+      },
+      "logbook.predicted": {
+        "source": {
+          "value": "Predicted"
+        },
+        "translate": true
+      },
+      "logbook.predicted_seeing": {
+        "source": {
+          "value": "Predicted seeing"
+        },
+        "translate": true
+      },
+      "logbook.predicted_transparency": {
+        "source": {
+          "value": "Predicted transparency"
+        },
+        "translate": true
+      },
+      "logbook.previous_conditions": {
+        "source": {
+          "value": "From previous observation"
+        },
+        "translate": true
+      },
+      "logbook.previous_entry": {
+        "source": {
+          "value": "Previous entry"
+        },
+        "translate": true,
+        "comment": "Observing logbook entry management and page navigation."
+      },
+      "logbook.print": {
+        "source": {
+          "value": "Print"
+        },
+        "translate": true
+      },
+      "logbook.print.auto_short": {
+        "source": {
+          "value": "Auto"
+        },
+        "translate": true,
+        "comment": "Short automatic-render source label beneath a mounted image on the printed folio."
+      },
+      "logbook.print.date": {
+        "source": {
+          "value": "%1$@ · %2$@ UTC (%3$@ %4$@)"
+        },
+        "translate": true,
+        "comment": "Printed folio date, UTC time, local time and local zone abbreviation."
+      },
+      "logbook.print.field_filter": {
+        "source": {
+          "value": "Field / Filter"
+        },
+        "translate": true,
+        "comment": "Optical field and filters column in the printed telemetry ledger."
+      },
+      "logbook.print.field_sketch": {
+        "source": {
+          "value": "Field Sketch"
+        },
+        "translate": true,
+        "comment": "Printed circular drawing panel beside the lunar disc."
+      },
+      "logbook.print.masthead": {
+        "source": {
+          "value": "Lunar observation logbook"
+        },
+        "translate": true,
+        "comment": "Masthead of the printed single-sheet observation overview."
+      },
+      "logbook.print.notes_continue": {
+        "source": {
+          "value": "Continued on following pages"
+        },
+        "translate": true,
+        "comment": "First printed page marker when observation notes continue on later pages."
+      },
+      "logbook.print.notes_continued": {
+        "source": {
+          "value": "Observation notes continued"
+        },
+        "translate": true,
+        "comment": "Heading for narrative overflow after the compact first printed sheet."
+      },
+      "logbook.print.photo": {
+        "source": {
+          "value": "Photograph"
+        },
+        "translate": true,
+        "comment": "Printed mounted camera or imported photo panel."
+      },
+      "logbook.print.plate_key": {
+        "source": {
+          "value": "Plate key"
+        },
+        "translate": true,
+        "comment": "Key identifying the four panels on the printed observation overview."
+      },
+      "logbook.print.plate_title": {
+        "source": {
+          "value": "Plate %1$@ - %2$@"
+        },
+        "translate": true,
+        "comment": "Printed plate ordinal (Roman numeral) and view title."
+      },
+      "logbook.print.transparency": {
+        "source": {
+          "value": "Trans %@"
+        },
+        "translate": true,
+        "comment": "Compact observed transparency readout on the printed folio. The detailed record uses the full label."
+      },
+      "logbook.programme": {
+        "source": {
+          "value": "Observing programme"
+        },
+        "translate": true
+      },
+      "logbook.programme.al_lunar": {
+        "source": {
+          "value": "Astronomical League · Lunar"
+        },
+        "translate": true
+      },
+      "logbook.programme.al_lunar_ii": {
+        "source": {
+          "value": "Astronomical League · Lunar II"
+        },
+        "translate": true
+      },
+      "logbook.programme.lunar_100": {
+        "source": {
+          "value": "Charles Wood · Lunar 100"
+        },
+        "translate": true
+      },
+      "logbook.programme.rasc_explore": {
+        "source": {
+          "value": "RASC · Explore the Moon"
+        },
+        "translate": true
+      },
+      "logbook.programme.rasc_williamson": {
+        "source": {
+          "value": "RASC · Isabel Williamson Lunar"
+        },
+        "translate": true
+      },
+      "logbook.programme_help": {
+        "source": {
+          "value": "Record a programme and task reference. Certification is reviewed by the programme organiser."
+        },
+        "translate": true
+      },
+      "logbook.programme_rules": {
+        "source": {
+          "value": "Programme requirements"
+        },
+        "translate": true
+      },
+      "logbook.quick.expand": {
+        "source": {
+          "value": "Open full logbook"
+        },
+        "translate": true
+      },
+      "logbook.quick.saved": {
+        "source": {
+          "value": "Observation saved"
+        },
+        "translate": true
+      },
+      "logbook.quick.title": {
+        "source": {
+          "value": "Quick entry"
+        },
+        "translate": true
+      },
+      "logbook.record_details": {
+        "source": {
+          "value": "Observation details"
+        },
+        "translate": true
+      },
+      "logbook.record_end": {
+        "source": {
+          "value": "Record end time"
+        },
+        "translate": true
+      },
+      "logbook.refresh_weather": {
+        "source": {
+          "value": "Refresh entry weather"
+        },
+        "translate": true
+      },
+      "logbook.rendering_time": {
+        "source": {
+          "value": "Rendered view · %@ UTC"
+        },
+        "translate": true
+      },
+      "logbook.retrieved": {
+        "source": {
+          "value": "Retrieved"
+        },
+        "translate": true
+      },
+      "logbook.seeing_corrected": {
+        "source": {
+          "value": "Seeing %d/5 · adjusted"
+        },
+        "translate": true
+      },
+      "logbook.seeing_predicted": {
+        "source": {
+          "value": "Seeing %d/5 · predicted"
+        },
+        "translate": true
+      },
+      "logbook.select": {
+        "source": {
+          "value": "Select entries"
+        },
+        "translate": true
+      },
+      "logbook.select_all": {
+        "source": {
+          "value": "Select All"
+        },
+        "translate": true,
+        "comment": "Observing logbook entry management and page navigation."
+      },
+      "logbook.selected_count": {
+        "source": {
+          "value": "%ld selected"
+        },
+        "translate": true,
+        "comment": "Observing logbook entry management and page navigation."
+      },
+      "logbook.sensor_height": {
+        "source": {
+          "value": "Sensor height (pixels)"
+        },
+        "translate": true
+      },
+      "logbook.sensor_width": {
+        "source": {
+          "value": "Sensor width (pixels)"
+        },
+        "translate": true
+      },
+      "logbook.session": {
+        "source": {
+          "value": "Observing session"
+        },
+        "translate": true
+      },
+      "logbook.session_name": {
+        "source": {
+          "value": "Session name (optional)"
+        },
+        "translate": true
+      },
+      "logbook.show_on_page": {
+        "source": {
+          "value": "Show on page"
+        },
+        "translate": true
+      },
+      "logbook.sky_summary": {
+        "source": {
+          "value": "Seeing %d/5 · Transparency %d/5"
+        },
+        "translate": true
+      },
+      "logbook.source_information": {
+        "source": {
+          "value": "Automatic source information"
+        },
+        "translate": true
+      },
+      "logbook.swipe_to_delete.help": {
+        "source": {
+          "value": "Swipe left on an entry to delete it."
+        },
+        "translate": true,
+        "comment": "Hint below the observing log list controls explaining the native deletion gesture."
+      },
+      "logbook.tap_edit": {
+        "source": {
+          "value": "Tap to edit"
+        },
+        "translate": true
+      },
+      "logbook.task_id": {
+        "source": {
+          "value": "Target or task number"
+        },
+        "translate": true
+      },
+      "logbook.temperature": {
+        "source": {
+          "value": "Temperature"
+        },
+        "translate": true
+      },
+      "logbook.title": {
+        "source": {
+          "value": "Observing logbook"
+        },
+        "translate": true
+      },
+      "logbook.transparency_corrected": {
+        "source": {
+          "value": "Transparency %d/5 · adjusted"
+        },
+        "translate": true
+      },
+      "logbook.transparency_predicted": {
+        "source": {
+          "value": "Transparency %d/5 · predicted"
+        },
+        "translate": true
+      },
+      "logbook.viewport_added": {
+        "source": {
+          "value": "Captured in this entry"
+        },
+        "translate": true
+      },
+      "logbook.viewport_not_added": {
+        "source": {
+          "value": "Preview · not added to this entry"
+        },
+        "translate": true
+      },
+      "logbook.viewport_preview": {
+        "source": {
+          "value": "Viewport preview"
+        },
+        "translate": true
+      },
+      "logbook.viewport_refresh": {
+        "source": {
+          "value": "Refresh viewport preview"
+        },
+        "translate": true
+      },
+      "logbook.weather": {
+        "source": {
+          "value": "Weather conditions"
+        },
+        "translate": true
+      },
+      "logbook.weather.current": {
+        "source": {
+          "value": "Reported weather"
+        },
+        "translate": true
+      },
+      "logbook.weather.forecast": {
+        "source": {
+          "value": "Forecast weather"
+        },
+        "translate": true
+      },
+      "logbook.weather.sample": {
+        "source": {
+          "value": "Sample weather"
+        },
+        "translate": true
+      },
+      "logbook.weather_attribution": {
+        "source": {
+          "value": "Weather attribution"
+        },
+        "translate": true
+      },
+      "logbook.weather_kind": {
+        "source": {
+          "value": "Weather data type"
+        },
+        "translate": true
+      },
+      "logbook.weather_source": {
+        "source": {
+          "value": "Weather source"
+        },
+        "translate": true
+      },
+      "logbook.weather_time": {
+        "source": {
+          "value": "Conditions valid at"
+        },
+        "translate": true
+      },
+      "logbook.wind_direction": {
+        "source": {
+          "value": "Wind direction"
+        },
+        "translate": true
+      },
+      "logbook.wind_speed": {
+        "source": {
+          "value": "Wind speed"
+        },
+        "translate": true
+      },
+      "logbook.write_note": {
+        "source": {
+          "value": "Write note"
+        },
+        "translate": true
+      },
       "lon=%.4f lat=%.4f zoom=%.3f": {
         "source": {
           "value": "lon=%.4f lat=%.4f zoom=%.3f"
@@ -16673,6 +18099,18 @@
       "n=%lld": {
         "source": {
           "value": "n=%lld"
+        },
+        "translate": true
+      },
+      "near sunrise": {
+        "source": {
+          "value": "near sunrise"
+        },
+        "translate": true
+      },
+      "near sunset": {
+        "source": {
+          "value": "near sunset"
         },
         "translate": true
       },
@@ -17223,6 +18661,202 @@
           "value": "Version"
         },
         "translate": true
+      },
+      "settings.acknowledgements.data": {
+        "source": {
+          "value": "Data and imagery"
+        },
+        "translate": true,
+        "comment": "Settings acknowledgements. Original third-party notices are displayed verbatim and are not translated."
+      },
+      "settings.acknowledgements.development": {
+        "source": {
+          "value": "Development components"
+        },
+        "translate": true,
+        "comment": "Settings acknowledgements. Original third-party notices are displayed verbatim and are not translated."
+      },
+      "settings.acknowledgements.introduction": {
+        "source": {
+          "value": "Credits and licence notices for software and data used by LiveMoon. Original notices retain their source language."
+        },
+        "translate": true,
+        "comment": "Settings acknowledgements. Original third-party notices are displayed verbatim and are not translated."
+      },
+      "settings.acknowledgements.software": {
+        "source": {
+          "value": "Software and fonts"
+        },
+        "translate": true,
+        "comment": "Settings acknowledgements. Original third-party notices are displayed verbatim and are not translated."
+      },
+      "settings.acknowledgements.source": {
+        "source": {
+          "value": "Source and licence"
+        },
+        "translate": true,
+        "comment": "Settings acknowledgements. Original third-party notices are displayed verbatim and are not translated."
+      },
+      "settings.acknowledgements.source.clementine": {
+        "source": {
+          "value": "Clementine UVVIS reflectance"
+        },
+        "translate": true,
+        "comment": "App-authored acknowledgements heading. Original legal notices and official provider names retain their source wording."
+      },
+      "settings.acknowledgements.source.composition": {
+        "source": {
+          "value": "Optional FeO / TiO₂ composition data"
+        },
+        "translate": true,
+        "comment": "App-authored acknowledgements heading. Original legal notices and official provider names retain their source wording."
+      },
+      "settings.acknowledgements.source.constellations": {
+        "source": {
+          "value": "Constellation lines — d3-celestial"
+        },
+        "translate": true,
+        "comment": "App-authored acknowledgements heading. Original legal notices and official provider names retain their source wording."
+      },
+      "settings.acknowledgements.source.ephemeris": {
+        "source": {
+          "value": "Ephemerides and reference data"
+        },
+        "translate": true,
+        "comment": "App-authored acknowledgements heading. Original legal notices and official provider names retain their source wording."
+      },
+      "settings.acknowledgements.source.gaia": {
+        "source": {
+          "value": "Gaia DR3 star catalogue"
+        },
+        "translate": true,
+        "comment": "App-authored acknowledgements heading. Original legal notices and official provider names retain their source wording."
+      },
+      "settings.acknowledgements.source.geology": {
+        "source": {
+          "value": "Optional USGS unified geologic map"
+        },
+        "translate": true,
+        "comment": "App-authored acknowledgements heading. Original legal notices and official provider names retain their source wording."
+      },
+      "settings.acknowledgements.source.global_moon": {
+        "source": {
+          "value": "Global Moon imagery and elevation"
+        },
+        "translate": true,
+        "comment": "App-authored acknowledgements heading. Original legal notices and official provider names retain their source wording."
+      },
+      "settings.acknowledgements.source.hyg": {
+        "source": {
+          "value": "HYG v3.8 star catalogue"
+        },
+        "translate": true,
+        "comment": "App-authored acknowledgements heading. Original legal notices and official provider names retain their source wording."
+      },
+      "settings.acknowledgements.source.iau_robbins": {
+        "source": {
+          "value": "Lunar names and crater catalogues"
+        },
+        "translate": true,
+        "comment": "App-authored acknowledgements heading. Original legal notices and official provider names retain their source wording."
+      },
+      "settings.acknowledgements.source.kaguya_tc": {
+        "source": {
+          "value": "Optional Kaguya Terrain Camera imagery"
+        },
+        "translate": true,
+        "comment": "App-authored acknowledgements heading. Original legal notices and official provider names retain their source wording."
+      },
+      "settings.acknowledgements.source.livemoon_carto": {
+        "source": {
+          "value": "LiveMoon Carto font"
+        },
+        "translate": true,
+        "comment": "App-authored acknowledgements heading. Original legal notices and official provider names retain their source wording."
+      },
+      "settings.acknowledgements.source.lroc_nac": {
+        "source": {
+          "value": "LROC NAC imagery and terrain"
+        },
+        "translate": true,
+        "comment": "App-authored acknowledgements heading. Original legal notices and official provider names retain their source wording."
+      },
+      "settings.acknowledgements.source.lroc_wac": {
+        "source": {
+          "value": "LROC WAC imagery"
+        },
+        "translate": true,
+        "comment": "App-authored acknowledgements heading. Original legal notices and official provider names retain their source wording."
+      },
+      "settings.acknowledgements.source.mission_flags": {
+        "source": {
+          "value": "Mission country flags"
+        },
+        "translate": true,
+        "comment": "App-authored acknowledgements heading. Original legal notices and official provider names retain their source wording."
+      },
+      "settings.acknowledgements.source.omat": {
+        "source": {
+          "value": "Kaguya optical maturity — development evaluation"
+        },
+        "translate": true,
+        "comment": "App-authored acknowledgements heading. Original legal notices and official provider names retain their source wording."
+      },
+      "settings.acknowledgements.source.online_content": {
+        "source": {
+          "value": "Wikipedia and online illustrations"
+        },
+        "translate": true,
+        "comment": "App-authored acknowledgements heading. Original legal notices and official provider names retain their source wording."
+      },
+      "settings.acknowledgements.source.photometry": {
+        "source": {
+          "value": "Lunar photometry"
+        },
+        "translate": true,
+        "comment": "App-authored acknowledgements heading. Original legal notices and official provider names retain their source wording."
+      },
+      "settings.acknowledgements.source.rust_standard_library": {
+        "source": {
+          "value": "Rust standard library 1.93.1"
+        },
+        "translate": true,
+        "comment": "App-authored acknowledgements heading. Original legal notices and official provider names retain their source wording."
+      },
+      "settings.acknowledgements.source.sldem": {
+        "source": {
+          "value": "LOLA / SELENE terrain"
+        },
+        "translate": true,
+        "comment": "App-authored acknowledgements heading. Original legal notices and official provider names retain their source wording."
+      },
+      "settings.acknowledgements.source.solar_system": {
+        "source": {
+          "value": "Solar-system textures and models"
+        },
+        "translate": true,
+        "comment": "App-authored acknowledgements heading. Original legal notices and official provider names retain their source wording."
+      },
+      "settings.acknowledgements.summary": {
+        "source": {
+          "value": "Data credits and software licences"
+        },
+        "translate": true,
+        "comment": "Settings acknowledgements. Original third-party notices are displayed verbatim and are not translated."
+      },
+      "settings.acknowledgements.title": {
+        "source": {
+          "value": "Acknowledgements"
+        },
+        "translate": true,
+        "comment": "Settings acknowledgements. Original third-party notices are displayed verbatim and are not translated."
+      },
+      "settings.acknowledgements.unavailable": {
+        "source": {
+          "value": "Acknowledgements could not be loaded."
+        },
+        "translate": true,
+        "comment": "Settings acknowledgements. Original third-party notices are displayed verbatim and are not translated."
       },
       "settings.action.cancel": {
         "source": {
@@ -21669,13 +23303,13 @@
       },
       "ui.atlas.measure.clear_hint": {
         "source": {
-          "value": "Removes the measurement and stops drawing."
+          "value": "Removes all points. Tap the Moon to start again."
         },
         "translate": true
       },
       "ui.atlas.measure.close_path": {
         "source": {
-          "value": "Close"
+          "value": "Close area"
         },
         "translate": true
       },
@@ -21807,7 +23441,7 @@
       },
       "ui.atlas.measure.end_path": {
         "source": {
-          "value": "End"
+          "value": "Done"
         },
         "translate": true
       },
@@ -21819,7 +23453,7 @@
       },
       "ui.atlas.measure.hint_distance": {
         "source": {
-          "value": "Choose Draw line, then tap points on the Moon. Choose End to finish the path."
+          "value": "Tap the Moon to start measuring. Drag to rotate; pinch to zoom."
         },
         "translate": true
       },
@@ -21831,13 +23465,13 @@
       },
       "ui.atlas.measure.hint_drawing_distance": {
         "source": {
-          "value": "Tap the Moon to add points. Choose End to finish. Drag a vertex to adjust it."
+          "value": "Tap to add points. Tap the first point to close an area, or choose Done to finish a path."
         },
         "translate": true
       },
       "ui.atlas.measure.hint_finished": {
         "source": {
-          "value": "Drag the four-arrow handle to move the measurement, or a vertex to adjust its shape. New starts another measurement; Clear removes it and stops drawing."
+          "value": "Drag a vertex to adjust it, or the four-arrow handle to move the measurement. New measurement starts again."
         },
         "translate": true
       },
@@ -21904,6 +23538,12 @@
       "ui.atlas.measure.minimum": {
         "source": {
           "value": "Minimum"
+        },
+        "translate": true
+      },
+      "ui.atlas.measure.new": {
+        "source": {
+          "value": "New measurement"
         },
         "translate": true
       },
@@ -24850,18 +26490,11 @@
         },
         "translate": true
       },
-      "ui.lightlab.ao": {
+      "ui.lightlab.allowArtificial": {
         "source": {
-          "value": "AO strength"
+          "value": "Allow artificial lighting"
         },
         "translate": true
-      },
-      "ui.lightlab.appearance": {
-        "source": {
-          "value": "Appearance"
-        },
-        "translate": true,
-        "comment": "Light Lab feature-finding treatment; independent of solar illumination."
       },
       "ui.lightlab.area": {
         "source": {
@@ -24911,12 +26544,6 @@
         },
         "translate": true
       },
-      "ui.lightlab.closestMiss": {
-        "source": {
-          "value": "No match within tolerance. Closest approach:"
-        },
-        "translate": true
-      },
       "ui.lightlab.copyAngles": {
         "source": {
           "value": "Use these angles in free form"
@@ -24929,9 +26556,21 @@
         },
         "translate": true
       },
+      "ui.lightlab.dateUnavailable": {
+        "source": {
+          "value": "Date search failed"
+        },
+        "translate": true
+      },
       "ui.lightlab.display": {
         "source": {
           "value": "Display"
+        },
+        "translate": true
+      },
+      "ui.lightlab.earlier": {
+        "source": {
+          "value": "Earlier"
         },
         "translate": true
       },
@@ -24950,12 +26589,6 @@
       "ui.lightlab.elevation": {
         "source": {
           "value": "Solar elevation"
-        },
-        "translate": true
-      },
-      "ui.lightlab.end": {
-        "source": {
-          "value": "End UTC"
         },
         "translate": true
       },
@@ -24983,39 +26616,9 @@
         },
         "translate": true
       },
-      "ui.lightlab.features": {
-        "source": {
-          "value": "Feature finder"
-        },
-        "translate": true
-      },
-      "ui.lightlab.featuresHint": {
-        "source": {
-          "value": "Rotate studio lighting to locate terrain features. This cartographic view is independent of sunlight and the clock."
-        },
-        "translate": true
-      },
-      "ui.lightlab.featuresSource": {
-        "source": {
-          "value": "Height-derived normals, eight-direction horizon AO to 20 km, and curvature cues at 4 and 12 km. AO is a sky-access approximation with amplified contrast. Sampling is limited by the displayed terrain grid; area edges have truncated horizon coverage. No imagery or vertical exaggeration is added."
-        },
-        "translate": true
-      },
-      "ui.lightlab.findDates": {
-        "source": {
-          "value": "Find dates for lighting angles"
-        },
-        "translate": true
-      },
       "ui.lightlab.fixedArea": {
         "source": {
           "value": "Fixed 384 × 384 km footprint. Tap the globe to place the frame, then inspect the area."
-        },
-        "translate": true
-      },
-      "ui.lightlab.freeHint": {
-        "source": {
-          "value": "Independent lighting scenario. These angles may have no real date analogue."
         },
         "translate": true
       },
@@ -25055,9 +26658,22 @@
         },
         "translate": true
       },
+      "ui.lightlab.imageTime": {
+        "source": {
+          "value": "Image time"
+        },
+        "translate": true,
+        "comment": "Timestamp of the physically dated Light Lab image currently presented while the shared clock advances."
+      },
       "ui.lightlab.inspectArea": {
         "source": {
           "value": "Inspect selected area"
+        },
+        "translate": true
+      },
+      "ui.lightlab.later": {
+        "source": {
+          "value": "Later"
         },
         "translate": true
       },
@@ -25070,6 +26686,18 @@
       "ui.lightlab.lighting": {
         "source": {
           "value": "Lighting"
+        },
+        "translate": true
+      },
+      "ui.lightlab.lightingInfo": {
+        "source": {
+          "value": "About lighting"
+        },
+        "translate": true
+      },
+      "ui.lightlab.lightingInfo.message": {
+        "source": {
+          "value": "Natural lighting stays on the Moon’s real Sun path. Turn on artificial lighting to choose any Sun position, including impossible lighting."
         },
         "translate": true
       },
@@ -25088,6 +26716,18 @@
       "ui.lightlab.loadingDetail": {
         "source": {
           "value": "Loading finer terrain…"
+        },
+        "translate": true
+      },
+      "ui.lightlab.loadingLighting": {
+        "source": {
+          "value": "Loading lighting…"
+        },
+        "translate": true
+      },
+      "ui.lightlab.loadingSunPath": {
+        "source": {
+          "value": "Loading real Sun path…"
         },
         "translate": true
       },
@@ -25115,21 +26755,39 @@
         },
         "translate": true
       },
+      "ui.lightlab.manualLight": {
+        "source": {
+          "value": "Manual light"
+        },
+        "translate": true
+      },
       "ui.lightlab.markings": {
         "source": {
           "value": "Surface markings"
         },
         "translate": true
       },
-      "ui.lightlab.matches": {
+      "ui.lightlab.matchingDate": {
         "source": {
-          "value": "Closest approaches within tolerance. Tap to load the global clock."
+          "value": "Finding date…"
         },
         "translate": true
       },
-      "ui.lightlab.noEarthFilter": {
+      "ui.lightlab.nextDate": {
         "source": {
-          "value": "The camera is free. Results do not filter for visibility from Earth."
+          "value": "Next match"
+        },
+        "translate": true
+      },
+      "ui.lightlab.nextDateInfo": {
+        "source": {
+          "value": "Matches start from now, within 0.25°. Coverage is limited to available dates; visibility from Earth is separate."
+        },
+        "translate": true
+      },
+      "ui.lightlab.noFutureMatch": {
+        "source": {
+          "value": "No match in available dates"
         },
         "translate": true
       },
@@ -25163,6 +26821,18 @@
         },
         "translate": true
       },
+      "ui.lightlab.previewLighting": {
+        "source": {
+          "value": "Preview this lighting"
+        },
+        "translate": true
+      },
+      "ui.lightlab.previewMode": {
+        "source": {
+          "value": "Preview"
+        },
+        "translate": true
+      },
       "ui.lightlab.reflected": {
         "source": {
           "value": "Reflected light"
@@ -25172,6 +26842,18 @@
       "ui.lightlab.rendering": {
         "source": {
           "value": "Rendering"
+        },
+        "translate": true
+      },
+      "ui.lightlab.responsiveRendering": {
+        "source": {
+          "value": "Faster settling"
+        },
+        "translate": true
+      },
+      "ui.lightlab.responsiveRenderingHint": {
+        "source": {
+          "value": "Approximates soft shadow edges for faster settling at full image resolution. Turn off for full shadow quality. Saved images and lighting diagnostics use full quality."
         },
         "translate": true
       },
@@ -25187,21 +26869,15 @@
         },
         "translate": true
       },
-      "ui.lightlab.search": {
+      "ui.lightlab.scrubHint": {
         "source": {
-          "value": "Find closest dates"
+          "value": "Drag Earlier or Later below the terrain. Small drags make fine changes; longer sweeps move through days."
         },
         "translate": true
       },
-      "ui.lightlab.searchCopyAngles": {
+      "ui.lightlab.scrubInfo": {
         "source": {
-          "value": "Use date/time lighting angles"
-        },
-        "translate": true
-      },
-      "ui.lightlab.searchHint": {
-        "source": {
-          "value": "Search the active lighting angles shown below at the selected surface point, using spherical angular error. Up to five years; UTC."
+          "value": "The strip changes the preview date. Sun height, direction and eclipse lighting use that same instant. Release to hold the lighting. Use this date applies it to the app clock. Manual light allows independent Sun angles."
         },
         "translate": true
       },
@@ -25214,12 +26890,6 @@
       "ui.lightlab.shadows": {
         "source": {
           "value": "Terrain cast shadows"
-        },
-        "translate": true
-      },
-      "ui.lightlab.sharedAppearance": {
-        "source": {
-          "value": "The right-side controls also apply here. Uniform light overrides sunlight to show surface details. Eclipse display places Earth at the global date and time."
         },
         "translate": true
       },
@@ -25247,33 +26917,15 @@
         },
         "translate": true
       },
-      "ui.lightlab.start": {
+      "ui.lightlab.sunBelowHorizon": {
         "source": {
-          "value": "Start UTC"
-        },
-        "translate": true
-      },
-      "ui.lightlab.studioAzimuth": {
-        "source": {
-          "value": "Studio light azimuth"
-        },
-        "translate": true
-      },
-      "ui.lightlab.sunlight": {
-        "source": {
-          "value": "Sunlight"
+          "value": "Sun below the reference horizon"
         },
         "translate": true
       },
       "ui.lightlab.surfacePoint": {
         "source": {
           "value": "Selected surface point"
-        },
-        "translate": true
-      },
-      "ui.lightlab.terrainBlend": {
-        "source": {
-          "value": "Terrain blend"
         },
         "translate": true
       },
@@ -25290,9 +26942,15 @@
         "translate": true,
         "comment": "Light Lab: native terrain lighting and shared-clock controls."
       },
-      "ui.lightlab.tolerance": {
+      "ui.lightlab.updatingDate": {
         "source": {
-          "value": "Tolerance"
+          "value": "Updating…"
+        },
+        "translate": true
+      },
+      "ui.lightlab.useDate": {
+        "source": {
+          "value": "Use this date"
         },
         "translate": true
       },
@@ -27051,11 +28709,32 @@
         },
         "translate": true
       },
+      "ui.observe.field.drag_help": {
+        "source": {
+          "value": "Drag the field to position it on the Moon."
+        },
+        "translate": true,
+        "comment": "Inline Observe field positioning help shared by cameras and eyepieces."
+      },
       "ui.observe.fov.blackout": {
         "source": {
           "value": "Black out outside FOV"
         },
         "translate": true
+      },
+      "ui.observe.image.camera_help": {
+        "source": {
+          "value": "Change camera in Manage."
+        },
+        "translate": true,
+        "comment": "Read-only active camera in the Observe rig card; camera changes use Manage."
+      },
+      "ui.observe.image.field": {
+        "source": {
+          "value": "Camera Field"
+        },
+        "translate": true,
+        "comment": "Title above the camera field-of-view and sensor readouts below Observe framing controls."
       },
       "ui.observe.image.fov_help": {
         "source": {
@@ -28535,6 +30214,150 @@
         },
         "translate": true
       },
+      "ui.observe.rig.current_setup": {
+        "source": {
+          "value": "Current setup"
+        },
+        "translate": true,
+        "comment": "Live equipment selection that does not match a saved visual rig."
+      },
+      "ui.observe.rig.default_image": {
+        "source": {
+          "value": "Imaging rig"
+        },
+        "translate": true,
+        "comment": "Short fallback name for an unnamed saved imaging rig."
+      },
+      "ui.observe.rig.default_visual": {
+        "source": {
+          "value": "Visual rig"
+        },
+        "translate": true,
+        "comment": "Short fallback name for an unnamed saved visual rig."
+      },
+      "ui.observe.rig.name": {
+        "source": {
+          "value": "Rig name"
+        },
+        "translate": true,
+        "comment": "Label for the optional user-defined rig name."
+      },
+      "ui.observe.rig.rename": {
+        "source": {
+          "value": "Rename rig"
+        },
+        "translate": true,
+        "comment": "Action to edit the saved rig name without changing equipment."
+      },
+      "ui.observe.rig.save_name": {
+        "source": {
+          "value": "Save name"
+        },
+        "translate": true,
+        "comment": "Commits the rig name in the rename dialog."
+      },
+      "ui.observe.setup.accessory_help": {
+        "source": {
+          "value": "Choose a Barlow or reducer if you use one. Otherwise, continue with None."
+        },
+        "translate": true
+      },
+      "ui.observe.setup.add_accessory": {
+        "source": {
+          "value": "Add accessory"
+        },
+        "translate": true
+      },
+      "ui.observe.setup.add_stage": {
+        "source": {
+          "value": "Add equipment"
+        },
+        "translate": true
+      },
+      "ui.observe.setup.after_save": {
+        "source": {
+          "value": "Your rig will be saved under Configurations. Use Manage to switch rigs or change a configuration."
+        },
+        "translate": true
+      },
+      "ui.observe.setup.camera_help": {
+        "source": {
+          "value": "Add and select the camera you will use for imaging."
+        },
+        "translate": true
+      },
+      "ui.observe.setup.configurations_help": {
+        "source": {
+          "value": "Select, edit or remove your saved rigs."
+        },
+        "translate": true
+      },
+      "ui.observe.setup.eyepiece_help": {
+        "source": {
+          "value": "Add and select the eyepiece you will use for visual observing."
+        },
+        "translate": true
+      },
+      "ui.observe.setup.library_help": {
+        "source": {
+          "value": "Save the telescopes, lenses, eyepieces, cameras and accessories you own."
+        },
+        "translate": true
+      },
+      "ui.observe.setup.next": {
+        "source": {
+          "value": "Continue"
+        },
+        "translate": true
+      },
+      "ui.observe.setup.replay": {
+        "source": {
+          "value": "Setup guide"
+        },
+        "translate": true
+      },
+      "ui.observe.setup.replay_hint": {
+        "source": {
+          "value": "Start the equipment setup guide again. Your saved equipment and rigs are kept."
+        },
+        "translate": true
+      },
+      "ui.observe.setup.rig_help": {
+        "source": {
+          "value": "Combine items from My equipment into a visual or imaging rig."
+        },
+        "translate": true
+      },
+      "ui.observe.setup.rig_stage": {
+        "source": {
+          "value": "Create your rig"
+        },
+        "translate": true
+      },
+      "ui.observe.setup.start": {
+        "source": {
+          "value": "Set up my equipment"
+        },
+        "translate": true
+      },
+      "ui.observe.setup.step": {
+        "source": {
+          "value": "Step %lld of %lld"
+        },
+        "translate": true
+      },
+      "ui.observe.setup.telescope_help": {
+        "source": {
+          "value": "Add your telescope or lens, then select it below. Search the catalogue or enter its specifications."
+        },
+        "translate": true
+      },
+      "ui.observe.setup.title": {
+        "source": {
+          "value": "Set up your equipment"
+        },
+        "translate": true
+      },
       "ui.observe.visual.add_eyepiece_help": {
         "source": {
           "value": "Add eyepieces in Manage"
@@ -28687,7 +30510,7 @@
       },
       "ui.terrain.dynamic30Hint": {
         "source": {
-          "value": "For HDR and Light Lab sunlight area views. Uses preview lighting and adaptive resolution during motion, then restores full detail when the scene stops. Terrain data and full-quality exports stay unchanged."
+          "value": "For HDR and Light Lab sunlight views. Uses preview lighting and adaptive resolution during motion, then restores full detail when the scene stops. Terrain data and full-quality exports stay unchanged."
         },
         "translate": true
       },
@@ -29520,10 +31343,10 @@
       },
       "NSCameraUsageDescription": {
         "source": {
-          "value": "The AR Moon guide uses your camera to show the Moon's predicted direction over your surroundings. No images are recorded."
+          "value": "Use your camera to take photos for your observing logbook and show the Moon's predicted direction in the AR guide."
         },
         "translate": true,
-        "comment": "System permission prompt for the AR Moon guide."
+        "comment": "System camera permission for logbook photos and the AR Moon guide."
       },
       "NSLocationWhenInUseUsageDescription": {
         "source": {

@@ -1,6 +1,6 @@
 {
   "locale": "es",
-  "source_sha256": "dd9fc27dc9d6b6fb08da6eb7f9cffb1fcd09eb4e5e6bff04eecbb8626bacc958",
+  "source_sha256": "25ad8c34735527e54daee7b5deafce51ac9b84bc59f92c8685c85e21724b487b",
   "tables": {
     "Localizable": {
       "": {
@@ -149,6 +149,18 @@
       },
       "%@ UTC": {
         "value": "%@ UTC"
+      },
+      "%@ after sunrise": {
+        "value": "%@ después de la salida del sol"
+      },
+      "%@ after sunset": {
+        "value": "%@ después de la puesta del sol"
+      },
+      "%@ before sunrise": {
+        "value": "%@ antes de la salida del sol"
+      },
+      "%@ before sunset": {
+        "value": "%@ antes de la puesta del sol"
       },
       "%@ below": {
         "value": "%@ Abajo"
@@ -6977,6 +6989,9 @@
       "Topographic limb mode requires installed fine terrain data.": {
         "value": "El modo topográfico de limbo requiere datos de terreno fino instalados."
       },
+      "Toronto (example)": {
+        "value": "Toronto (ejemplo)"
+      },
       "Toronto, ON": {
         "value": "Toronto, Ontario"
       },
@@ -7030,6 +7045,9 @@
       },
       "Triton": {
         "value": "Tritón"
+      },
+      "True bearing %@ degrees, %@": {
+        "value": "Acimut verdadero de %1$@ grados, %2$@"
       },
       "True bearing %lld degrees, %@": {
         "value": "Verdadero rodamiento %1$lld grados, %2$@"
@@ -7904,6 +7922,681 @@
       "location.status.unknown": {
         "value": "Estado de permiso de ubicación no disponible."
       },
+      "logbook.action.new": {
+        "value": "Nuevo"
+      },
+      "logbook.action.select": {
+        "value": "Seleccionar"
+      },
+      "logbook.add_target": {
+        "value": "Añadir objetivo a esta sesión"
+      },
+      "logbook.add_target_heading": {
+        "value": "Añadir un objetivo"
+      },
+      "logbook.add_view": {
+        "value": "Añadir esta vista"
+      },
+      "logbook.added_to_page": {
+        "value": "Añadido a la página"
+      },
+      "logbook.autosave.help": {
+        "value": "Los cambios se guardan automáticamente."
+      },
+      "logbook.camera.access_message": {
+        "value": "Permite el acceso de LiveMoon a la cámara en Ajustes para tomar fotos directamente en tu cuaderno de observación."
+      },
+      "logbook.camera.access_title": {
+        "value": "Permitir el acceso a la cámara"
+      },
+      "logbook.camera.take_photo": {
+        "value": "Tomar una foto"
+      },
+      "logbook.camera.unavailable": {
+        "value": "No hay una cámara disponible en este dispositivo. Puedes añadir fotos desde tu biblioteca de fotos."
+      },
+      "logbook.camera_photo": {
+        "value": "Foto de la cámara"
+      },
+      "logbook.capture.area": {
+        "value": "Área de captura"
+      },
+      "logbook.capture.back": {
+        "value": "Volver al cuaderno de observación"
+      },
+      "logbook.capture.disc": {
+        "value": "Solo disco lunar"
+      },
+      "logbook.capture.disc_help": {
+        "value": "«Disco lunar» captura solo la Luna. Se excluyen el campo de visión (FOV), las etiquetas y las capas del cielo."
+      },
+      "logbook.capture.frame_action": {
+        "value": "Encuadrar y capturar"
+      },
+      "logbook.capture.frame_help": {
+        "value": "Ajuste la ventana de visualización en vivo y el reloj, luego agregue la vista seleccionada."
+      },
+      "logbook.capture.frame_title": {
+        "value": "Encuadra la vista"
+      },
+      "logbook.capture.open_stage": {
+        "value": "Vista previa y captura"
+      },
+      "logbook.capture.preview": {
+        "value": "Vista lista para capturar"
+      },
+      "logbook.capture.return": {
+        "value": "Escribe y dibuja"
+      },
+      "logbook.capture.stage": {
+        "value": "Preparar una captura"
+      },
+      "logbook.capture.stage_help": {
+        "value": "La Luna completa está centrada en este encuadre. Se incluyen las etiquetas y las capas activadas de la vista. Ajusta el reloj de arriba y añade esta vista a la lámina seleccionada."
+      },
+      "logbook.capture.timestamp": {
+        "value": "Hora de captura: %@"
+      },
+      "logbook.capture.viewport": {
+        "value": "Ventana de visualización"
+      },
+      "logbook.capture_into": {
+        "value": "Capturar en el cuaderno de observación"
+      },
+      "logbook.catalogue": {
+        "value": "Catálogo de objetivos"
+      },
+      "logbook.catalogue_id": {
+        "value": "Identificador de catálogo"
+      },
+      "logbook.choose_session": {
+        "value": "Elegir sesión"
+      },
+      "logbook.cloud_percent": {
+        "value": "Cobertura de nubes"
+      },
+      "logbook.coordinates": {
+        "value": "%@°%@, %@°%@"
+      },
+      "logbook.corrected_sky_quality": {
+        "value": "Calidad del cielo corregida por el observador"
+      },
+      "logbook.corrected_values": {
+        "value": "Las ediciones del observador se guardan con esta entrada. Los valores automáticos originales se conservan en el archivo editable."
+      },
+      "logbook.dark_mode": {
+        "value": "Cuaderno de observación oscuro"
+      },
+      "logbook.delete.action": {
+        "value": "Eliminar"
+      },
+      "logbook.delete.confirm": {
+        "value": "¿Eliminar observaciones?"
+      },
+      "logbook.delete.many_message": {
+        "value": "¿Eliminar %ld observaciones, incluidas sus capturas, dibujos y borradores en esta ventana? Esta acción no se puede deshacer."
+      },
+      "logbook.delete.one_message": {
+        "value": "¿Eliminar «%@», incluidas sus capturas, dibujos y borradores en esta ventana? Esta acción no se puede deshacer."
+      },
+      "logbook.delete.selected": {
+        "value": "Eliminar observaciones seleccionadas"
+      },
+      "logbook.delete_observation": {
+        "value": "Eliminar observación"
+      },
+      "logbook.deselect_all": {
+        "value": "Deseleccionar todo"
+      },
+      "logbook.details": {
+        "value": "Detalles de entrada"
+      },
+      "logbook.dew_point": {
+        "value": "Punto de rocío"
+      },
+      "logbook.direction.east": {
+        "value": "E"
+      },
+      "logbook.direction.north": {
+        "value": "N"
+      },
+      "logbook.direction.south": {
+        "value": "S"
+      },
+      "logbook.direction.west": {
+        "value": "O"
+      },
+      "logbook.done_editing": {
+        "value": "Edición lista"
+      },
+      "logbook.done_selecting": {
+        "value": "Listo"
+      },
+      "logbook.done_writing": {
+        "value": "Terminar de escribir"
+      },
+      "logbook.edit_conditions": {
+        "value": "Editar condiciones de observación"
+      },
+      "logbook.edit_details": {
+        "value": "Editar detalles"
+      },
+      "logbook.edit_equipment": {
+        "value": "Editar equipo y óptica"
+      },
+      "logbook.edit_equipment_help": {
+        "value": "Editar valores para esta entrada. Su biblioteca de equipos no ha cambiado."
+      },
+      "logbook.editing_details": {
+        "value": "Edición de detalles de observación"
+      },
+      "logbook.end": {
+        "value": "Hora de finalización"
+      },
+      "logbook.entries": {
+        "value": "Observaciones"
+      },
+      "logbook.entry_details": {
+        "value": "Editar detalles de la entrada"
+      },
+      "logbook.entry_position": {
+        "value": "Entrada %ld de %ld"
+      },
+      "logbook.entry_title": {
+        "value": "Título de la entrada"
+      },
+      "logbook.export.notes": {
+        "value": "Notas y detalles de observación"
+      },
+      "logbook.export.recorded_epoch": {
+        "value": "Hora registrada (UTC)"
+      },
+      "logbook.export_archive": {
+        "value": "Exportar archivo editable"
+      },
+      "logbook.export_pdf": {
+        "value": "Exportar PDF"
+      },
+      "logbook.export_session": {
+        "value": "Exportar esta sesión"
+      },
+      "logbook.export_share": {
+        "value": "Exportar, imprimir o compartir"
+      },
+      "logbook.field_appearance": {
+        "value": "Papel oscuro para uso en el campo"
+      },
+      "logbook.fov_height": {
+        "value": "Campo vertical (°)"
+      },
+      "logbook.fov_width": {
+        "value": "Campo horizontal (°)"
+      },
+      "logbook.generated.add": {
+        "value": "Añadir vistas automáticas"
+      },
+      "logbook.generated.below_horizon": {
+        "value": "Bajo el horizonte · detalle ampliado"
+      },
+      "logbook.generated.choose_site": {
+        "value": "Elija un sitio de observación en Editar detalles para preparar las vistas del cielo."
+      },
+      "logbook.generated.constellations": {
+        "value": "Líneas de constelaciones"
+      },
+      "logbook.generated.custom_view": {
+        "value": "Añadir vista personalizada"
+      },
+      "logbook.generated.disc_fov_help": {
+        "value": "El campo de visión (FOV) registrado aparece delineado en este disco. «Encuadrar y capturar» añade una imagen del disco lunar sin capas superpuestas."
+      },
+      "logbook.generated.error": {
+        "value": "No se pudieron preparar las vistas del cielo. Por favor, inténtalo de nuevo."
+      },
+      "logbook.generated.field_caption": {
+        "value": "100° × 73,4° · Horizonte ilustrativo"
+      },
+      "logbook.generated.fov_original_help": {
+        "value": "El contorno forma parte de esta captura original. Las nuevas capturas del campo de visión (FOV) permiten mostrarlo u ocultarlo."
+      },
+      "logbook.generated.fov_outline": {
+        "value": "Contorno del campo de visión (FOV)"
+      },
+      "logbook.generated.illumination": {
+        "value": "%.1f%% iluminado · detalle ampliado"
+      },
+      "logbook.generated.labels": {
+        "value": "Etiquetas"
+      },
+      "logbook.generated.lines_short": {
+        "value": "Líneas"
+      },
+      "logbook.generated.loading": {
+        "value": "Preparando vistas del cielo…"
+      },
+      "logbook.generated.moon_inset": {
+        "value": "Luna ampliada"
+      },
+      "logbook.generated.refresh": {
+        "value": "Actualizar vistas automáticas"
+      },
+      "logbook.generated.stale": {
+        "value": "La hora o ubicación de la entrada ha cambiado. Actualice las vistas automáticas cuando esté listo."
+      },
+      "logbook.header.automatic": {
+        "value": "RELLENADO AUTOMÁTICAMENTE"
+      },
+      "logbook.header.edited": {
+        "value": "EDITADO"
+      },
+      "logbook.header.optical_train": {
+        "value": "Tren óptico"
+      },
+      "logbook.header.position_air": {
+        "value": "Posición y aire"
+      },
+      "logbook.header.reference": {
+        "value": "Entrada %@"
+      },
+      "logbook.header.sky_conditions": {
+        "value": "Condiciones del cielo"
+      },
+      "logbook.header.title": {
+        "value": "REGISTRO DE OBSERVACIÓN LUNAR"
+      },
+      "logbook.humidity": {
+        "value": "Humedad"
+      },
+      "logbook.index": {
+        "value": "Índice del cuaderno de observación"
+      },
+      "logbook.invalid_end": {
+        "value": "La hora de finalización debe ser después del inicio de la observación."
+      },
+      "logbook.invalid_record": {
+        "value": "Comprueba las horas de la observación, el tiempo, el equipo y los valores lunares antes de guardar."
+      },
+      "logbook.invalid_weather": {
+        "value": "Compruebe las medidas meteorológicas: los porcentajes deben ser de 0 a 100 y la velocidad del viento no puede ser negativa."
+      },
+      "logbook.libration_latitude": {
+        "value": "Libración en latitud (°)"
+      },
+      "logbook.libration_longitude": {
+        "value": "Libración en longitud (°)"
+      },
+      "logbook.mark_image": {
+        "value": "Marcar imagen"
+      },
+      "logbook.mark_image_help": {
+        "value": "Dibuja sobre la imagen. Las marcas permanecen unidas a ella al moverla o cambiar su tamaño en la página."
+      },
+      "logbook.measured_weather": {
+        "value": "Mediciones y correcciones del observador"
+      },
+      "logbook.method": {
+        "value": "Método de observación"
+      },
+      "logbook.method.binoculars": {
+        "value": "Binoculares"
+      },
+      "logbook.method.imaging": {
+        "value": "Astrofotografía"
+      },
+      "logbook.method.telescope": {
+        "value": "Telescopio"
+      },
+      "logbook.method.unaidedEye": {
+        "value": "A simple vista"
+      },
+      "logbook.model_run": {
+        "value": "Ejecución del modelo de calidad del cielo"
+      },
+      "logbook.moon_options": {
+        "value": "Captura de la Luna"
+      },
+      "logbook.mounted.freehand": {
+        "value": "Dibujo a mano alzada"
+      },
+      "logbook.mounted.help": {
+        "value": "Seleccione una vista para anotar o abra el boceto en blanco para dibujar a mano alzada."
+      },
+      "logbook.mounted_views": {
+        "value": "Vistas y fotografías insertadas"
+      },
+      "logbook.new_session": {
+        "value": "Iniciar una nueva sesión"
+      },
+      "logbook.next_entry": {
+        "value": "Siguiente entrada"
+      },
+      "logbook.next_target": {
+        "value": "Siguiente objetivo en esta sesión"
+      },
+      "logbook.none": {
+        "value": "Ninguno"
+      },
+      "logbook.object.down": {
+        "value": "Mover hacia abajo"
+      },
+      "logbook.object.larger": {
+        "value": "Hacer más grande"
+      },
+      "logbook.object.left": {
+        "value": "Mover a la izquierda"
+      },
+      "logbook.object.right": {
+        "value": "Mover a la derecha"
+      },
+      "logbook.object.smaller": {
+        "value": "Hacer más pequeño"
+      },
+      "logbook.object.up": {
+        "value": "Mover hacia arriba"
+      },
+      "logbook.objective": {
+        "value": "Objetivo de observación (opcional)"
+      },
+      "logbook.observation_details": {
+        "value": "Objetivo, fecha y sitio"
+      },
+      "logbook.observer": {
+        "value": "Observador"
+      },
+      "logbook.observer_estimate": {
+        "value": "Estimación del observador"
+      },
+      "logbook.open": {
+        "value": "Abrir el cuaderno de observación"
+      },
+      "logbook.overview.age": {
+        "value": "Edad lunar %@ días"
+      },
+      "logbook.overview.age_label": {
+        "value": "Edad lunar (días)"
+      },
+      "logbook.overview.age_short": {
+        "value": "Edad %@ d"
+      },
+      "logbook.overview.colongitude": {
+        "value": "Colongitud %@°"
+      },
+      "logbook.overview.colongitude_short": {
+        "value": "Colong. %@°"
+      },
+      "logbook.overview.libration": {
+        "value": "%@°%@"
+      },
+      "logbook.page.free_text": {
+        "value": "Texto en la página"
+      },
+      "logbook.page.images": {
+        "value": "Imágenes y bocetos"
+      },
+      "logbook.page.notes": {
+        "value": "Notas y detalles de observación"
+      },
+      "logbook.page.observation": {
+        "value": "Registro de observación"
+      },
+      "logbook.page.sketch": {
+        "value": "Página de bocetos"
+      },
+      "logbook.page.sketch_hint": {
+        "value": "Dibuja aquí o marca una imagen"
+      },
+      "logbook.page_tools": {
+        "value": "Herramientas de página"
+      },
+      "logbook.paper.a4": {
+        "value": "A4"
+      },
+      "logbook.paper.letter": {
+        "value": "Carta (EE. UU.)"
+      },
+      "logbook.paper_size": {
+        "value": "Tamaño de papel"
+      },
+      "logbook.plate.blank": {
+        "value": "Boceto en blanco"
+      },
+      "logbook.plate.custom": {
+        "value": "Vista personalizada"
+      },
+      "logbook.plate.disc": {
+        "value": "Disco lunar"
+      },
+      "logbook.plate.empty": {
+        "value": "Vacío"
+      },
+      "logbook.plate.fov": {
+        "value": "FOV"
+      },
+      "logbook.plate.hint": {
+        "value": "Rellena con una captura o foto, o dibuja en el círculo"
+      },
+      "logbook.plate.open_sketch": {
+        "value": "Abrir boceto"
+      },
+      "logbook.plate.populated": {
+        "value": "Relleno"
+      },
+      "logbook.plate.sketch": {
+        "value": "Esbozo"
+      },
+      "logbook.plate.styles": {
+        "value": "Estilo de vista"
+      },
+      "logbook.plate.wide": {
+        "value": "Vista amplia"
+      },
+      "logbook.plates": {
+        "value": "Láminas"
+      },
+      "logbook.position_summary": {
+        "value": "Alt %@° · Az %@°"
+      },
+      "logbook.predicted": {
+        "value": "Previsto"
+      },
+      "logbook.predicted_seeing": {
+        "value": "Seeing previsto"
+      },
+      "logbook.predicted_transparency": {
+        "value": "Transparencia prevista"
+      },
+      "logbook.previous_conditions": {
+        "value": "De la observación anterior"
+      },
+      "logbook.previous_entry": {
+        "value": "Entrada anterior"
+      },
+      "logbook.print": {
+        "value": "Imprimir"
+      },
+      "logbook.print.auto_short": {
+        "value": "Auto"
+      },
+      "logbook.print.date": {
+        "value": "%1$@ · %2$@ UTC (%3$@ %4$@)"
+      },
+      "logbook.print.field_filter": {
+        "value": "Campo / Filtro"
+      },
+      "logbook.print.field_sketch": {
+        "value": "Boceto de campo"
+      },
+      "logbook.print.masthead": {
+        "value": "Cuaderno de observación lunar"
+      },
+      "logbook.print.notes_continue": {
+        "value": "Continúa en las siguientes páginas"
+      },
+      "logbook.print.notes_continued": {
+        "value": "Notas de observación (continuación)"
+      },
+      "logbook.print.photo": {
+        "value": "Fotografía"
+      },
+      "logbook.print.plate_key": {
+        "value": "Leyenda de las láminas"
+      },
+      "logbook.print.plate_title": {
+        "value": "Lámina %1$@ - %2$@"
+      },
+      "logbook.print.transparency": {
+        "value": "Transp. %@"
+      },
+      "logbook.programme": {
+        "value": "Programa de observación"
+      },
+      "logbook.programme.al_lunar": {
+        "value": "Astronomical League · Lunar"
+      },
+      "logbook.programme.al_lunar_ii": {
+        "value": "Astronomical League · Lunar II"
+      },
+      "logbook.programme.lunar_100": {
+        "value": "Charles Wood · Lunar 100"
+      },
+      "logbook.programme.rasc_explore": {
+        "value": "RASC · Explore the Moon"
+      },
+      "logbook.programme.rasc_williamson": {
+        "value": "RASC · Isabel Williamson Lunar"
+      },
+      "logbook.programme_help": {
+        "value": "Registre un programa y una referencia de tarea. La certificación es revisada por el organizador del programa."
+      },
+      "logbook.programme_rules": {
+        "value": "Requisitos del programa"
+      },
+      "logbook.quick.expand": {
+        "value": "Abrir el cuaderno de observación completo"
+      },
+      "logbook.quick.saved": {
+        "value": "Observación guardada"
+      },
+      "logbook.quick.title": {
+        "value": "Entrada rápida"
+      },
+      "logbook.record_details": {
+        "value": "Detalles de la observación"
+      },
+      "logbook.record_end": {
+        "value": "Registrar la hora de finalización"
+      },
+      "logbook.refresh_weather": {
+        "value": "Actualizar el tiempo de esta observación"
+      },
+      "logbook.rendering_time": {
+        "value": "Vista renderizada · %@ UTC"
+      },
+      "logbook.retrieved": {
+        "value": "Recuperado"
+      },
+      "logbook.seeing_corrected": {
+        "value": "Seeing %d/5 · ajustado"
+      },
+      "logbook.seeing_predicted": {
+        "value": "Seeing %d/5 · previsto"
+      },
+      "logbook.select": {
+        "value": "Seleccionar entradas"
+      },
+      "logbook.select_all": {
+        "value": "Seleccionar todo"
+      },
+      "logbook.selected_count": {
+        "value": "Seleccionados: %ld"
+      },
+      "logbook.sensor_height": {
+        "value": "Altura del sensor (píxeles)"
+      },
+      "logbook.sensor_width": {
+        "value": "Ancho del sensor (píxeles)"
+      },
+      "logbook.session": {
+        "value": "Sesión de observación"
+      },
+      "logbook.session_name": {
+        "value": "Nombre de la sesión (opcional)"
+      },
+      "logbook.show_on_page": {
+        "value": "Mostrar en la página"
+      },
+      "logbook.sky_summary": {
+        "value": "Seeing %d/5 · Transparencia %d/5"
+      },
+      "logbook.source_information": {
+        "value": "Información de origen automática"
+      },
+      "logbook.swipe_to_delete.help": {
+        "value": "Desliza el dedo hacia la izquierda en una entrada para eliminarla."
+      },
+      "logbook.tap_edit": {
+        "value": "Toque para editar"
+      },
+      "logbook.task_id": {
+        "value": "Número de objetivo o tarea"
+      },
+      "logbook.temperature": {
+        "value": "Temperatura"
+      },
+      "logbook.title": {
+        "value": "Cuaderno de observación"
+      },
+      "logbook.transparency_corrected": {
+        "value": "Transparencia %d/5 · ajustada"
+      },
+      "logbook.transparency_predicted": {
+        "value": "Transparencia %d/5 · prevista"
+      },
+      "logbook.viewport_added": {
+        "value": "Capturado en esta entrada"
+      },
+      "logbook.viewport_not_added": {
+        "value": "Vista previa · no añadido a esta entrada"
+      },
+      "logbook.viewport_preview": {
+        "value": "Vista previa de la ventana gráfica"
+      },
+      "logbook.viewport_refresh": {
+        "value": "Actualizar vista previa de la ventana gráfica"
+      },
+      "logbook.weather": {
+        "value": "Condiciones meteorológicas"
+      },
+      "logbook.weather.current": {
+        "value": "Tiempo reportado"
+      },
+      "logbook.weather.forecast": {
+        "value": "Pronóstico del tiempo"
+      },
+      "logbook.weather.sample": {
+        "value": "Tiempo de muestra"
+      },
+      "logbook.weather_attribution": {
+        "value": "Atribución de los datos meteorológicos"
+      },
+      "logbook.weather_kind": {
+        "value": "Tipo de datos meteorológicos"
+      },
+      "logbook.weather_source": {
+        "value": "Fuente meteorológica"
+      },
+      "logbook.weather_time": {
+        "value": "Condiciones válidas a las"
+      },
+      "logbook.wind_direction": {
+        "value": "Dirección del viento"
+      },
+      "logbook.wind_speed": {
+        "value": "Velocidad del viento"
+      },
+      "logbook.write_note": {
+        "value": "Escribe una nota"
+      },
       "lon=%.4f lat=%.4f zoom=%.3f": {
         "value": "Lon=%.4f lat=%.4f zoom=%.3f"
       },
@@ -7936,6 +8629,12 @@
       },
       "n=%lld": {
         "value": "N=%lld"
+      },
+      "near sunrise": {
+        "value": "cerca del amanecer"
+      },
+      "near sunset": {
+        "value": "cerca de la puesta del sol"
       },
       "network allowed": {
         "value": "Red permitida"
@@ -8194,6 +8893,90 @@
       },
       "settings.about.version": {
         "value": "Variante"
+      },
+      "settings.acknowledgements.data": {
+        "value": "Datos e imágenes"
+      },
+      "settings.acknowledgements.development": {
+        "value": "Componentes de desarrollo"
+      },
+      "settings.acknowledgements.introduction": {
+        "value": "Créditos y avisos de licencia del software y los datos utilizados por LiveMoon. Los avisos originales se conservan en su idioma de origen."
+      },
+      "settings.acknowledgements.software": {
+        "value": "Software y fuentes"
+      },
+      "settings.acknowledgements.source": {
+        "value": "Fuente y licencia"
+      },
+      "settings.acknowledgements.source.clementine": {
+        "value": "Reflectancia Clementine UVVIS"
+      },
+      "settings.acknowledgements.source.composition": {
+        "value": "Datos opcionales de composición de FeO / TiO₂"
+      },
+      "settings.acknowledgements.source.constellations": {
+        "value": "Líneas de constelaciones — d3-celestial"
+      },
+      "settings.acknowledgements.source.ephemeris": {
+        "value": "Efemérides y datos de referencia"
+      },
+      "settings.acknowledgements.source.gaia": {
+        "value": "Catálogo estelar Gaia DR3"
+      },
+      "settings.acknowledgements.source.geology": {
+        "value": "Mapa geológico unificado opcional del USGS"
+      },
+      "settings.acknowledgements.source.global_moon": {
+        "value": "Imágenes y elevación global de la Luna"
+      },
+      "settings.acknowledgements.source.hyg": {
+        "value": "Catálogo estelar HYG v3.8"
+      },
+      "settings.acknowledgements.source.iau_robbins": {
+        "value": "Nombres lunares y catálogos de cráteres"
+      },
+      "settings.acknowledgements.source.kaguya_tc": {
+        "value": "Imágenes opcionales de la Terrain Camera de Kaguya"
+      },
+      "settings.acknowledgements.source.livemoon_carto": {
+        "value": "Fuente LiveMoon Carto"
+      },
+      "settings.acknowledgements.source.lroc_nac": {
+        "value": "Imágenes y terreno LROC NAC"
+      },
+      "settings.acknowledgements.source.lroc_wac": {
+        "value": "Imágenes LROC WAC"
+      },
+      "settings.acknowledgements.source.mission_flags": {
+        "value": "Banderas de los países de las misiones"
+      },
+      "settings.acknowledgements.source.omat": {
+        "value": "Madurez óptica de Kaguya — evaluación en desarrollo"
+      },
+      "settings.acknowledgements.source.online_content": {
+        "value": "Wikipedia e ilustraciones en línea"
+      },
+      "settings.acknowledgements.source.photometry": {
+        "value": "Fotometría lunar"
+      },
+      "settings.acknowledgements.source.rust_standard_library": {
+        "value": "Biblioteca estándar de Rust 1.93.1"
+      },
+      "settings.acknowledgements.source.sldem": {
+        "value": "Terreno LOLA / SELENE"
+      },
+      "settings.acknowledgements.source.solar_system": {
+        "value": "Texturas y modelos del sistema solar"
+      },
+      "settings.acknowledgements.summary": {
+        "value": "Créditos de datos y licencias de software"
+      },
+      "settings.acknowledgements.title": {
+        "value": "Agradecimientos"
+      },
+      "settings.acknowledgements.unavailable": {
+        "value": "No se han podido cargar los agradecimientos."
       },
       "settings.action.cancel": {
         "value": "Cancelar"
@@ -10263,7 +11046,7 @@
         "value": "Fotografías regionales de primer plano, donde la cobertura está disponible. Requiere WAC."
       },
       "ui.atlas.layers.none": {
-        "value": "Nona"
+        "value": "Ninguno"
       },
       "ui.atlas.layers.opacity": {
         "value": "Opacidad de superposición"
@@ -10401,10 +11184,10 @@
         "value": "Libre de cargos"
       },
       "ui.atlas.measure.clear_hint": {
-        "value": "Elimina la medida y deja de dibujar."
+        "value": "Elimina todos los puntos. Toca la Luna para empezar de nuevo."
       },
       "ui.atlas.measure.close_path": {
-        "value": "Fin"
+        "value": "Cerrar área"
       },
       "ui.atlas.measure.delete_vertex": {
         "value": "Eliminar"
@@ -10470,22 +11253,22 @@
         "value": "Final"
       },
       "ui.atlas.measure.end_path": {
-        "value": "Final"
+        "value": "Listo"
       },
       "ui.atlas.measure.hint_area": {
         "value": "Dibuja un área y, a continuación, pulsa al menos tres puntos. Toque el primer punto de nuevo o elija Cerrar para finalizar."
       },
       "ui.atlas.measure.hint_distance": {
-        "value": "Selecciona Dibujar línea y, a continuación, pulsa puntos en la Luna. Elija Fin para finalizar el camino."
+        "value": "Toca la Luna para empezar a medir. Arrastra para girar; pellizca para ampliar o reducir."
       },
       "ui.atlas.measure.hint_drawing_area": {
         "value": "Toca la Luna para añadir al menos tres puntos. Toque el primer punto de nuevo o elija Cerrar para finalizar."
       },
       "ui.atlas.measure.hint_drawing_distance": {
-        "value": "Toca la Luna para añadir puntos. Elija Finalizar para finalizar. Arrastre un vértice para ajustarlo."
+        "value": "Toca para añadir puntos. Toca el primero para cerrar un área o elige Listo para terminar un trazado."
       },
       "ui.atlas.measure.hint_finished": {
-        "value": "Arrastre el mango de cuatro flechas para mover la medida, o un vértice para ajustar su forma. Nuevo inicia otra medición; Clear la elimina y deja de dibujar."
+        "value": "Arrastra un vértice para ajustarlo o el control de cuatro flechas para mover la medición. Nueva medición permite empezar de nuevo."
       },
       "ui.atlas.measure.hint_first": {
         "value": "Toque puntos en la luna para construir un camino."
@@ -10519,6 +11302,9 @@
       },
       "ui.atlas.measure.minimum": {
         "value": "Mínimo"
+      },
+      "ui.atlas.measure.new": {
+        "value": "Nueva medición"
       },
       "ui.atlas.measure.new.area": {
         "value": "Nueva área"
@@ -11990,11 +12776,8 @@
       "ui.libration.visualization": {
         "value": "Visualización"
       },
-      "ui.lightlab.ao": {
-        "value": "Fuerza AO"
-      },
-      "ui.lightlab.appearance": {
-        "value": "Aspecto"
+      "ui.lightlab.allowArtificial": {
+        "value": "Permitir iluminación artificial"
       },
       "ui.lightlab.area": {
         "value": "Área seleccionada"
@@ -12020,17 +12803,20 @@
       "ui.lightlab.cameraValue": {
         "value": "Vista longitud %.1f°, latitud %.1f°, distancia %.0f km"
       },
-      "ui.lightlab.closestMiss": {
-        "value": "No hay coincidencia dentro de la tolerancia. Enfoque más cercano:"
-      },
       "ui.lightlab.copyAngles": {
         "value": "Usa estos ángulos en forma libre"
       },
       "ui.lightlab.dateMode": {
         "value": "Fecha y hora"
       },
+      "ui.lightlab.dateUnavailable": {
+        "value": "Error al buscar fecha"
+      },
       "ui.lightlab.display": {
         "value": "Pantalla"
+      },
+      "ui.lightlab.earlier": {
+        "value": "Antes"
       },
       "ui.lightlab.earthshine": {
         "value": "Earthshine · aumento de la visibilidad"
@@ -12040,9 +12826,6 @@
       },
       "ui.lightlab.elevation": {
         "value": "Elevación solar"
-      },
-      "ui.lightlab.end": {
-        "value": "Fin UTC"
       },
       "ui.lightlab.error.date": {
         "value": "La iluminación con fecha no está disponible en este momento. Intervalos UTC admitidos: %@. Elija una hora admitida con el reloj global."
@@ -12056,23 +12839,8 @@
       "ui.lightlab.exposure": {
         "value": "Exposición"
       },
-      "ui.lightlab.features": {
-        "value": "Buscador de características"
-      },
-      "ui.lightlab.featuresHint": {
-        "value": "Gire la iluminación del estudio para localizar las características del terreno. Esta vista cartográfica es independiente de la luz solar y del reloj."
-      },
-      "ui.lightlab.featuresSource": {
-        "value": "Normales derivadas de la altura, horizonte de ocho direcciones AO a 20 km, y señales de curvatura a 4 y 12 km. AO es una aproximación de acceso al cielo con contraste amplificado. El muestreo está limitado por la cuadrícula del terreno que se muestra; los bordes del área tienen cobertura de horizonte truncada. No se añaden imágenes ni exageraciones verticales."
-      },
-      "ui.lightlab.findDates": {
-        "value": "Encuentra fechas para los ángulos de iluminación"
-      },
       "ui.lightlab.fixedArea": {
         "value": "Huella fija de 384 × 384 km. Toque el globo terráqueo para colocar el marco y luego inspeccione el área."
-      },
-      "ui.lightlab.freeHint": {
-        "value": "Escenario de iluminación independiente. Estos ángulos pueden no tener un análogo de fecha real."
       },
       "ui.lightlab.freeMode": {
         "value": "Forma libre"
@@ -12092,14 +12860,26 @@
       "ui.lightlab.height": {
         "value": "Elevación de la superficie"
       },
+      "ui.lightlab.imageTime": {
+        "value": "Hora de la imagen"
+      },
       "ui.lightlab.inspectArea": {
         "value": "Inspeccione el área seleccionada"
+      },
+      "ui.lightlab.later": {
+        "value": "Después"
       },
       "ui.lightlab.latitude": {
         "value": "Latitud N"
       },
       "ui.lightlab.lighting": {
         "value": "Iluminación"
+      },
+      "ui.lightlab.lightingInfo": {
+        "value": "Acerca de la iluminación"
+      },
+      "ui.lightlab.lightingInfo.message": {
+        "value": "La iluminación natural sigue la trayectoria real del Sol en la Luna. Activa la iluminación artificial para elegir cualquier posición del Sol, incluso una imposible en la realidad."
       },
       "ui.lightlab.limits": {
         "value": "Luz solar directa y sombras del terreno. Solo brillo relativo: sin albedo calibrado, modelo Hapke o interreflexión ajustado en el renderizador en tiempo real. El globo terráqueo con fecha Earthshine utiliza una Tierra simplificada y un impulso de visualización. La pantalla Eclipse reutiliza el modelo atmosférico aproximado de la aplicación; no es transporte de luz calibrado. El disco solar finito tiene diez niveles de visibilidad. La búsqueda de fechas refina los enfoques más cercanos muestreados; no establece la observabilidad de la Tierra."
@@ -12109,6 +12889,12 @@
       },
       "ui.lightlab.loadingDetail": {
         "value": "Cargando terreno más fino..."
+      },
+      "ui.lightlab.loadingLighting": {
+        "value": "Cargando iluminación…"
+      },
+      "ui.lightlab.loadingSunPath": {
+        "value": "Cargando la trayectoria real del Sol…"
       },
       "ui.lightlab.localGeometry": {
         "value": "Área seleccionada: huella fija de 384 km centrada en las coordenadas seleccionadas. La resolución de la fuente se muestra arriba. Verdadero relieve y curvatura lunar. La incertidumbre ámbar marca rayos claros que abandonan el cultivo."
@@ -12122,14 +12908,23 @@
       "ui.lightlab.lookAtPoint": {
         "value": "Mira el punto seleccionado"
       },
+      "ui.lightlab.manualLight": {
+        "value": "Luz manual"
+      },
       "ui.lightlab.markings": {
         "value": "Marcas de superficie"
       },
-      "ui.lightlab.matches": {
-        "value": "Enfoques más cercanos dentro de la tolerancia. Toque para cargar el reloj global."
+      "ui.lightlab.matchingDate": {
+        "value": "Buscando fecha…"
       },
-      "ui.lightlab.noEarthFilter": {
-        "value": "La cámara es gratuita. Los resultados no filtran la visibilidad desde la Tierra."
+      "ui.lightlab.nextDate": {
+        "value": "Próxima coincidencia"
+      },
+      "ui.lightlab.nextDateInfo": {
+        "value": "Se busca desde ahora, con una tolerancia de 0,25°, dentro de las fechas disponibles. La visibilidad desde la Tierra se considera por separado."
+      },
+      "ui.lightlab.noFutureMatch": {
+        "value": "Sin coincidencia en fechas disponibles"
       },
       "ui.lightlab.oblique": {
         "value": "Oblicuo"
@@ -12146,6 +12941,12 @@
       "ui.lightlab.pathTracing": {
         "value": "Trazado de rutas"
       },
+      "ui.lightlab.previewLighting": {
+        "value": "Previsualizar esta iluminación"
+      },
+      "ui.lightlab.previewMode": {
+        "value": "Vista previa"
+      },
       "ui.lightlab.reflected": {
         "value": "Luz reflejada"
       },
@@ -12158,23 +12959,17 @@
       "ui.lightlab.scene": {
         "value": "Terreno"
       },
-      "ui.lightlab.search": {
-        "value": "Encuentra las fechas más cercanas"
+      "ui.lightlab.scrubHint": {
+        "value": "Arrastra debajo del terreno hacia Antes o Después. Los movimientos pequeños ajustan con precisión; los largos recorren días."
       },
-      "ui.lightlab.searchCopyAngles": {
-        "value": "Utilice ángulos de iluminación de fecha/hora"
-      },
-      "ui.lightlab.searchHint": {
-        "value": "Busque los ángulos de iluminación activa que se muestran a continuación en el punto de superficie seleccionado, utilizando el error angular esférico. Hasta cinco años; UTC."
+      "ui.lightlab.scrubInfo": {
+        "value": "La barra cambia la fecha de vista previa. La altura y dirección del Sol y la iluminación de eclipses usan el mismo instante. Suelta para mantener la iluminación. Usar esta fecha ajusta el reloj de la app. La luz manual permite ajustar los ángulos por separado."
       },
       "ui.lightlab.selectHint": {
         "value": "Toque el globo terráqueo o introduzca las coordenadas. La recolección utiliza la esfera de referencia; los errores crecen cerca del limbo."
       },
       "ui.lightlab.shadows": {
         "value": "El terreno proyecta sombras"
-      },
-      "ui.lightlab.sharedAppearance": {
-        "value": "Los controles del lado derecho también se aplican aquí. La luz uniforme anula la luz solar para mostrar los detalles de la superficie. La pantalla del eclipse coloca la Tierra en la fecha y hora global."
       },
       "ui.lightlab.sharedClock": {
         "value": "Utiliza el reloj global de arriba. UTC es la hora de recepción de la luz solar en la Luna."
@@ -12188,20 +12983,11 @@
       "ui.lightlab.sources": {
         "value": "Límites de datos y modelos"
       },
-      "ui.lightlab.start": {
-        "value": "Inicio UTC"
-      },
-      "ui.lightlab.studioAzimuth": {
-        "value": "Acimut de luz de estudio"
-      },
-      "ui.lightlab.sunlight": {
-        "value": "Luz del sol"
+      "ui.lightlab.sunBelowHorizon": {
+        "value": "Sol bajo el horizonte de referencia"
       },
       "ui.lightlab.surfacePoint": {
         "value": "Punto de superficie seleccionado"
-      },
-      "ui.lightlab.terrainBlend": {
-        "value": "Mezcla de terreno"
       },
       "ui.lightlab.terrainMeshDEM": {
         "value": "Miembro existente DEM · %.0f m espaciado de malla. Verdadero alivio y curvatura."
@@ -12209,8 +12995,11 @@
       "ui.lightlab.title": {
         "value": "Laboratorio de luz"
       },
-      "ui.lightlab.tolerance": {
-        "value": "Tolerancia"
+      "ui.lightlab.updatingDate": {
+        "value": "Actualizando…"
+      },
+      "ui.lightlab.useDate": {
+        "value": "Usar esta fecha"
       },
       "ui.lightlab.viewportHint": {
         "value": "Iluminación del terreno lunar. Arrastre a la órbita, pellizque para hacer zoom, mueva dos dedos para pan, gire para rodar, toque dos veces para restablecer. Toque el globo terráqueo para seleccionar un punto."
@@ -13044,7 +13833,7 @@
         "value": "No hay equipo guardado en esta categoría."
       },
       "ui.observe.equipment.none_saved_selection": {
-        "value": "Nona"
+        "value": "Ninguno"
       },
       "ui.observe.equipment.reducer": {
         "value": "Tubo reductor"
@@ -13088,8 +13877,17 @@
       "ui.observe.eyepiece.catalog.title": {
         "value": "Catálogo de oculares"
       },
+      "ui.observe.field.drag_help": {
+        "value": "Arrastra el campo para colocarlo en la Luna."
+      },
       "ui.observe.fov.blackout": {
         "value": "Apagón fuera de FOV"
+      },
+      "ui.observe.image.camera_help": {
+        "value": "Cambia la cámara en Administrar."
+      },
+      "ui.observe.image.field": {
+        "value": "Campo de la cámara"
       },
       "ui.observe.image.fov_help": {
         "value": "Arrastra el marco de la cámara para colocarlo. Toque la Luna para cambiar el objetivo; use Seleccionar objetivo para buscar en Atlas."
@@ -13722,10 +14520,10 @@
         "value": "Configuraciones"
       },
       "ui.observe.manage.create_configuration_help": {
-        "value": "Utilice Manage para ensamblar y guardar una configuración."
+        "value": "Utiliza Administrar para montar y guardar una configuración."
       },
       "ui.observe.manage.create_rig": {
-        "value": "Crear plataforma"
+        "value": "Crear equipo"
       },
       "ui.observe.manage.delete": {
         "value": "Eliminar"
@@ -13752,7 +14550,7 @@
         "value": "Vacío"
       },
       "ui.observe.manage.load_rig": {
-        "value": "Carga"
+        "value": "Cargar"
       },
       "ui.observe.manage.missing_equipment": {
         "value": "Algunos equipos ya no están en Mi equipo."
@@ -13791,7 +14589,7 @@
         "value": "Configuraciones guardadas"
       },
       "ui.observe.manage.saved_rigs": {
-        "value": "Plataformas de imágenes guardadas"
+        "value": "Equipos de astrofotografía guardados"
       },
       "ui.observe.manage.scope_short": {
         "value": "Visor / lente"
@@ -13812,7 +14610,7 @@
         "value": "Uso"
       },
       "ui.observe.manage.use_rig": {
-        "value": "Uso"
+        "value": "Usar"
       },
       "ui.observe.mode.equipment": {
         "value": "Equipo"
@@ -13828,6 +14626,75 @@
       },
       "ui.observe.mode.visual": {
         "value": "Visual"
+      },
+      "ui.observe.rig.current_setup": {
+        "value": "Configuración actual"
+      },
+      "ui.observe.rig.default_image": {
+        "value": "Equipo de astrofotografía"
+      },
+      "ui.observe.rig.default_visual": {
+        "value": "Equipo de observación visual"
+      },
+      "ui.observe.rig.name": {
+        "value": "Nombre del equipo"
+      },
+      "ui.observe.rig.rename": {
+        "value": "Renombrar equipo"
+      },
+      "ui.observe.rig.save_name": {
+        "value": "Guardar nombre"
+      },
+      "ui.observe.setup.accessory_help": {
+        "value": "Selecciona una lente de Barlow o un reductor de focal si utilizas uno. En caso contrario, continúa con Ninguno."
+      },
+      "ui.observe.setup.add_accessory": {
+        "value": "Añadir accesorio"
+      },
+      "ui.observe.setup.add_stage": {
+        "value": "Añadir equipo"
+      },
+      "ui.observe.setup.after_save": {
+        "value": "Tu equipo se guardará en Configuraciones. Utiliza Administrar para cambiar de equipo o modificar una configuración."
+      },
+      "ui.observe.setup.camera_help": {
+        "value": "Añade y selecciona la cámara que utilizarás para astrofotografía."
+      },
+      "ui.observe.setup.configurations_help": {
+        "value": "Selecciona, edita o elimina tus equipos guardados."
+      },
+      "ui.observe.setup.eyepiece_help": {
+        "value": "Añade y selecciona el ocular que utilizarás para la observación visual."
+      },
+      "ui.observe.setup.library_help": {
+        "value": "Guarde los telescopios, lentes, oculares, cámaras y accesorios que posea."
+      },
+      "ui.observe.setup.next": {
+        "value": "Continuar"
+      },
+      "ui.observe.setup.replay": {
+        "value": "Guía de configuración"
+      },
+      "ui.observe.setup.replay_hint": {
+        "value": "Inicia de nuevo la guía de configuración. Se conservarán tus equipos y configuraciones guardados."
+      },
+      "ui.observe.setup.rig_help": {
+        "value": "Combina elementos de Mi equipo para crear un equipo de observación visual o de astrofotografía."
+      },
+      "ui.observe.setup.rig_stage": {
+        "value": "Crear tu equipo"
+      },
+      "ui.observe.setup.start": {
+        "value": "Configurar mi equipo"
+      },
+      "ui.observe.setup.step": {
+        "value": "Paso %lld de %lld"
+      },
+      "ui.observe.setup.telescope_help": {
+        "value": "Agregue su telescopio o lente, luego selecciónelo a continuación. Busque en el catálogo o introduzca sus especificaciones."
+      },
+      "ui.observe.setup.title": {
+        "value": "Configura tu equipo"
       },
       "ui.observe.visual.add_eyepiece_help": {
         "value": "Añadir oculares en Administrar"
@@ -13905,7 +14772,7 @@
         "value": "Representación dinámica · 30 fps"
       },
       "ui.terrain.dynamic30Hint": {
-        "value": "Para vistas del área de luz solar HDR y Light Lab. Utiliza la iluminación de vista previa y la resolución adaptativa durante el movimiento, luego restaura todos los detalles cuando la escena se detiene. Los datos del terreno y las exportaciones de calidad completa se mantienen sin cambios."
+        "value": "Para las vistas HDR y las vistas de luz solar del Laboratorio de luz. Utiliza iluminación de vista previa y resolución adaptativa durante el movimiento, y restaura todos los detalles cuando la escena se detiene. Los datos del terreno y las exportaciones con calidad completa se mantienen sin cambios."
       },
       "ui.terrain.refiningSurface": {
         "value": "Refinamiento de la superficie..."
@@ -14269,6 +15136,12 @@
       },
       "≥ 0.35": {
         "value": "≥ 0.35"
+      },
+      "ui.lightlab.responsiveRendering": {
+        "value": "Estabilización más rápida"
+      },
+      "ui.lightlab.responsiveRenderingHint": {
+        "value": "Aproxima los bordes de las sombras suaves para que la imagen se estabilice antes a resolución completa. Desactiva esta opción para obtener la máxima calidad de sombras. Las imágenes guardadas y los diagnósticos de iluminación usan la máxima calidad."
       }
     },
     "Viewport": {
@@ -14302,7 +15175,7 @@
         "value": "MoonIOSTest"
       },
       "NSCameraUsageDescription": {
-        "value": "La guía lunar de realidad aumentada usa la cámara para mostrar la dirección prevista de la Luna sobre tu entorno. No se graban imágenes."
+        "value": "Usa la cámara para tomar fotos para tu cuaderno de observación y mostrar la dirección prevista de la Luna en la guía de RA."
       },
       "NSLocationWhenInUseUsageDescription": {
         "value": "Tu ubicación se usa para representar con precisión la iluminación y la orientación de la Luna."
